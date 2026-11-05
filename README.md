@@ -5,14 +5,14 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img width="100%" src="./hero.svg?v=3" alt="Gaurav Khaladkar Hero Section" />
+  <img width="100%" src="./hero.svg?v=4" alt="Gaurav Khaladkar Hero Section" />
 </a>
 
 <br/>
 
 <!-- Dynamic Typing SVG Header -->
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Associate+Engineer+%7C+Linux+%26+Cloud+DevOps;AWS+(EC2%2C+EKS%2C+Lambda)+%2B+Terraform+%2B+CI%2FCD;Docker%2C+Kubernetes%2C+Helm+%2B+Prometheus+%26+Grafana;Java+Spring+Boot+%2B+Python+Boto3+%2B+REST+APIs;Oracle+Agentic+AI+%2B+AWS+Cloud+Practitioner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Associate+Engineer+%7C+Linux+%26+Cloud+DevOps;AWS+(EC2%2C+EKS%2C+Lambda)+%2B+Terraform+%2B+CI%2FCD;Docker%2C+Kubernetes%2C+Helm+%2B+Prometheus+%26+Grafana;Java+Spring+Boot+%2B+Python+Boto3+%2B+REST+APIs;Oracle+Agentic+AI+Foundations+Associate+(2026)" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -66,8 +66,7 @@ education:
   - degree: Bachelor of Computer Science (B.C.S.)
     institution: H.V. Desai College, Pune University (2022)
 credentials:
-  - AWS Certified Cloud Practitioner (Amazon Web Services)
-  - Oracle Certified Foundations Associate: Agentic AI (2026 – 2028)
+  - Oracle Certified: Agentic AI Foundations Associate (2026 – 2028)
   - Accenture Nordics: Developer Job Simulation
 industry_experience:
   - company: Mentore Solution
@@ -87,7 +86,7 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <!-- ██              TECH STACK — FUTURISTIC ARSENAL                  ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./tech_stack.svg?v=3" alt="Tech Stack" />
+<img width="100%" src="./tech_stack.svg?v=4" alt="Tech Stack" />
 
 </div>
 
@@ -228,12 +227,12 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 
 <div align="center">
   <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/oracle_agentic_ai.svg?v=2" alt="Oracle Agentic AI Foundations"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/aws_cloud_practitioner.svg?v=2" alt="AWS Certified Cloud Practitioner"/></a>&nbsp;
-  <a href="https://www.theforage.com/" target="_blank"><img width="32%" src="./certs/accenture_nordics.svg?v=2" alt="Accenture Nordics Simulation"/></a>
+  <a href="https://www.theforage.com/" target="_blank"><img width="32%" src="./certs/accenture_nordics.svg?v=2" alt="Accenture Nordics Simulation"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=2" alt="Spring Boot &amp; REST APIs"/></a>
   <br/><br/>
-  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=2" alt="Spring Boot &amp; REST APIs"/></a>&nbsp;
   <a href="https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform" target="_blank"><img width="32%" src="./certs/jwt_security.svg?v=2" alt="JWT Auth &amp; Security"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/ai-chat-workbench" target="_blank"><img width="32%" src="./certs/react_frontend.svg?v=2" alt="Advanced React.js"/></a>
+  <a href="https://github.com/Gaurav-Khaladkar/ai-chat-workbench" target="_blank"><img width="32%" src="./certs/react_frontend.svg?v=2" alt="Advanced React.js"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform" target="_blank"><img width="32%" src="./certs/sql_database.svg?v=2" alt="Relational SQL &amp; Optimization"/></a>
 </div>
 
 <br/>
