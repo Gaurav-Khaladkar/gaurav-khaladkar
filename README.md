@@ -269,20 +269,6 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██              GITHUB TROPHIES                                  ██ -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-<br/>
-<div align="center">
-  <a href="https://github.com/Gaurav-Khaladkar">
-    <img src="https://github-profile-trophy.vercel.app/?username=Gaurav-Khaladkar&amp;theme=radical&amp;no-frame=false&amp;no-bg=true&amp;margin-w=4" alt="Gaurav's GitHub Trophies" />
-  </a>
-</div>
-<br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
 <!-- ██              GITHUB STATS — SYSTEM TELEMETRY                  ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
@@ -298,15 +284,11 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <br/><br/>
 
 <!-- Top Languages -->
-<img width="44%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gaurav-Khaladkar&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=040910&amp;title_color=38BDF8&amp;text_color=c9d1d9" alt="Top Languages"/>
+<div align="center">
+  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gaurav-Khaladkar&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=040910&amp;title_color=38BDF8&amp;text_color=c9d1d9" alt="Top Languages"/>
+</div>
 
-<br/><br/>
-
-<!-- Contribution Activity Graph -->
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gaurav-Khaladkar&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=040910&amp;color=38BDF8&amp;line=22D3EE&amp;point=ffffff&amp;area=true&amp;area_color=5EEAD4" alt="Activity Graph"/>
-
-<br/><br/>
-
+<br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
