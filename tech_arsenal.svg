@@ -31,9 +31,9 @@
 <style>
   .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
   .title { font-weight: 800; font-size: 26px; fill: #ffffff; letter-spacing: 1.5px; filter: url(#textGlow); }
-  .subtitle { font-weight: 700; font-size: 14.5px; letter-spacing: 1.5px; }
-  .item-text { font-weight: 600; font-size: 14.5px; fill: #E0F2FE; }
-  .glass-card { fill: url(#glassGrad); stroke: rgba(56, 189, 248, 0.22); stroke-width: 1.4; rx: 16; filter: url(#softShadow); }
+  .subtitle { font-weight: 700; font-size: 14px; letter-spacing: 1.5px; }
+  .item-text { font-weight: 600; font-size: 14px; fill: #E0F2FE; }
+  .glass-card { fill: url(#glassGrad); stroke-width: 1.4; rx: 16; filter: url(#softShadow); }
   
   .dashboard { opacity: 0; animation: fadeIn 1.2s ease forwards; animation-delay: 0.2s; }
   @keyframes fadeIn { to { opacity: 1; } }
@@ -69,9 +69,297 @@
 
 <!-- ════════════════════════ ROW 1 (y = 145) ════════════════════════ -->
 
-<!-- Card 1: AI & AGENTIC -->
+<!-- Card 1: LINUX ADMIN -->
 <g transform="translate(40, 145)">
-  <rect width="230" height="250" class="glass-card" stroke="#c084fc" stroke-opacity="0.4"/>
+  <rect width="230" height="250" class="glass-card" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#38bdf8" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#38bdf8">LINUX ADMIN</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <rect x="1" y="2" width="14" height="14" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <path d="M4,7 L7,9.5 L4,12 M8,12 L12,12" stroke="#38bdf8" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <text x="24" y="13" class="item-text">Linux Server Admin</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <circle cx="8" cy="6" r="3" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <path d="M3,15 C3,11 6,11 8,11 C10,11 13,11 13,15" stroke="#38bdf8" stroke-width="1.4" fill="none"/>
+    <text x="24" y="13" class="item-text">User &amp; Permissions</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <circle cx="8" cy="9" r="6" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <circle cx="8" cy="9" r="2" fill="#38bdf8"/>
+    <path d="M8,1 L8,4 M8,14 L8,17 M1,9 L4,9 M14,9 L17,9" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">systemd Services</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <path d="M3,2 L11,2 L14,5 L14,16 L3,16 Z" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <line x1="6" y1="8" x2="11" y2="8" stroke="#38bdf8" stroke-width="1.2"/>
+    <line x1="6" y1="11" x2="11" y2="11" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">Log Analysis &amp; CLI</text>
+  </g>
+</g>
+
+<!-- Card 2: MONITORING & OPS -->
+<g transform="translate(292, 145)">
+  <rect width="230" height="250" class="glass-card" stroke="#f43f5e" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#f43f5e" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#f43f5e" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#f43f5e">MONITORING &amp; OPS</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <path d="M2,14 L5,9 L8,12 L12,4 L15,8" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="4" r="1.5" fill="#f43f5e"/>
+    <text x="24" y="13" class="item-text">Prometheus &amp; Grafana</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <circle cx="8" cy="9" r="6" fill="none" stroke="#f43f5e" stroke-width="1.4"/>
+    <path d="M8,9 L11,6" stroke="#f43f5e" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="8" cy="9" r="1.5" fill="#f43f5e"/>
+    <text x="24" y="13" class="item-text">AWS CloudWatch</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <path d="M2,9 L5,9 L7,4 L9,14 L11,8 L12,9 L15,9" fill="none" stroke="#f43f5e" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="24" y="13" class="item-text">Server Health Checks</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <path d="M8,2 L14,5 L14,10 C14,14 8,17 8,17 C8,17 2,14 2,10 L2,5 Z" fill="none" stroke="#f43f5e" stroke-width="1.4"/>
+    <path d="M8,6 L8,10 M8,12.5 L8,13" stroke="#f43f5e" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="24" y="13" class="item-text">RCA &amp; L2/L3 Escalation</text>
+  </g>
+</g>
+
+<!-- Card 3: CLOUD & FINOPS -->
+<g transform="translate(544, 145)">
+  <rect width="230" height="250" class="glass-card" stroke="#f59e0b" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#f59e0b" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#f59e0b">CLOUD &amp; FINOPS</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <path d="M3,11 C2,9 3,6 6,6 C7,4 10,4 11,5 C13,4 15,6 15,8 C16,9 15,12 13,12 L3,12 Z" fill="none" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="24" y="13" class="item-text">AWS (Lambda, EKS, EC2)</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <path d="M2,9 L7,4 L12,9 M7,4 L7,15" stroke="#f59e0b" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <circle cx="12" cy="12" r="2" fill="#f59e0b"/>
+    <text x="24" y="13" class="item-text">EventBridge, IAM &amp; VPC</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <path d="M2,5 L8,11 L14,5 M2,11 L8,17 L14,11" stroke="#f59e0b" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <text x="24" y="13" class="item-text">Cost Optimization FinOps</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6" fill="none" stroke="#f59e0b" stroke-width="1.3"/>
+    <text x="24" y="13" class="item-text">AWS Cloud Practitioner</text>
+  </g>
+</g>
+
+<!-- Card 4: IAC & CI/CD -->
+<g transform="translate(796, 145)">
+  <rect width="230" height="250" class="glass-card" stroke="#818cf8" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#818cf8" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#818cf8" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#818cf8">IAC &amp; CI/CD</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <polygon points="1,2 6,5 6,11 1,8" fill="none" stroke="#818cf8" stroke-width="1.3"/>
+    <polygon points="7,5 12,8 12,14 7,11" fill="none" stroke="#818cf8" stroke-width="1.3"/>
+    <polygon points="7,1 12,4 12,7 7,4" fill="none" stroke="#818cf8" stroke-width="1.3"/>
+    <text x="24" y="13" class="item-text">Terraform (IaC)</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <circle cx="4" cy="5" r="2" fill="#818cf8"/>
+    <circle cx="12" cy="5" r="2" fill="#818cf8"/>
+    <circle cx="8" cy="13" r="2" fill="#818cf8"/>
+    <line x1="4" y1="5" x2="8" y2="13" stroke="#818cf8" stroke-width="1.2"/>
+    <line x1="12" y1="5" x2="8" y2="13" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">Jenkins Pipelines</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <circle cx="8" cy="9" r="6" fill="none" stroke="#818cf8" stroke-width="1.4"/>
+    <path d="M5,9 L8,6 L11,9 M8,6 L8,13" stroke="#818cf8" stroke-width="1.3" fill="none"/>
+    <text x="24" y="13" class="item-text">GitHub Actions CI/CD</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <path d="M8,2 L14,5 L14,10 C14,14 8,17 8,17 C8,17 2,14 2,10 L2,5 Z" fill="none" stroke="#818cf8" stroke-width="1.3"/>
+    <path d="M5,9 L7,11 L11,7" stroke="#818cf8" stroke-width="1.4" fill="none"/>
+    <text x="24" y="13" class="item-text">SonarQube &amp; Trivy</text>
+  </g>
+</g>
+
+<!-- Card 5: CONTAINERS & K8S -->
+<g transform="translate(1048, 145)">
+  <rect width="230" height="250" class="glass-card" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#06b6d4" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#06b6d4" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#06b6d4">CONTAINERS &amp; K8S</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <path d="M1,10 Q6,15 15,10 Q14,6 7,6 Z" fill="none" stroke="#06b6d4" stroke-width="1.4"/>
+    <rect x="5" y="4" width="2" height="2" fill="#06b6d4"/>
+    <rect x="8" y="4" width="2" height="2" fill="#06b6d4"/>
+    <text x="24" y="13" class="item-text">Docker Multi-Stage</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <circle cx="8" cy="9" r="7" fill="none" stroke="#06b6d4" stroke-width="1.4"/>
+    <circle cx="8" cy="9" r="2.5" fill="#06b6d4"/>
+    <line x1="8" y1="2" x2="8" y2="6.5" stroke="#06b6d4" stroke-width="1.2"/>
+    <line x1="8" y1="11.5" x2="8" y2="16" stroke="#06b6d4" stroke-width="1.2"/>
+    <line x1="2" y1="9" x2="5.5" y2="9" stroke="#06b6d4" stroke-width="1.2"/>
+    <line x1="10.5" y1="9" x2="14" y2="9" stroke="#06b6d4" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">Kubernetes (EKS)</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <path d="M8,2 L14,7 L11,15 L5,15 L2,7 Z" fill="none" stroke="#06b6d4" stroke-width="1.4"/>
+    <circle cx="8" cy="9" r="2" fill="#06b6d4"/>
+    <text x="24" y="13" class="item-text">Helm 3 Charts</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <rect x="1" y="2" width="6" height="6" rx="1" fill="none" stroke="#06b6d4" stroke-width="1.3"/>
+    <rect x="9" y="2" width="6" height="6" rx="1" fill="none" stroke="#06b6d4" stroke-width="1.3"/>
+    <rect x="1" y="10" width="6" height="6" rx="1" fill="none" stroke="#06b6d4" stroke-width="1.3"/>
+    <rect x="9" y="10" width="6" height="6" rx="1" fill="none" stroke="#06b6d4" stroke-width="1.3"/>
+    <text x="24" y="13" class="item-text">Docker Compose</text>
+  </g>
+</g>
+
+<!-- ════════════════════════ ROW 2 (y = 440) ════════════════════════ -->
+
+<!-- Card 6: NETWORKING -->
+<g transform="translate(40, 440)">
+  <rect width="230" height="250" class="glass-card" stroke="#facc15" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#facc15" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#facc15" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#facc15">NETWORKING</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <circle cx="4" cy="9" r="2.5" fill="none" stroke="#facc15" stroke-width="1.3"/>
+    <circle cx="12" cy="5" r="2.5" fill="none" stroke="#facc15" stroke-width="1.3"/>
+    <circle cx="12" cy="13" r="2.5" fill="none" stroke="#facc15" stroke-width="1.3"/>
+    <line x1="6" y1="8" x2="10" y2="6" stroke="#facc15" stroke-width="1.2"/>
+    <line x1="6" y1="10" x2="10" y2="12" stroke="#facc15" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">TCP/IP &amp; DNS</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <rect x="1" y="4" width="14" height="10" rx="2" fill="none" stroke="#facc15" stroke-width="1.4"/>
+    <line x1="4" y1="9" x2="12" y2="9" stroke="#facc15" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">DHCP &amp; Port Routing</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <path d="M2,9 Q5,3 8,9 T14,9" fill="none" stroke="#facc15" stroke-width="1.4"/>
+    <text x="24" y="13" class="item-text">ping, netstat &amp; nslookup</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <rect x="2" y="3" width="12" height="12" rx="2" fill="none" stroke="#facc15" stroke-width="1.3"/>
+    <path d="M5,7 L8,4 L11,7 M8,4 L8,14" stroke="#facc15" stroke-width="1.2" fill="none"/>
+    <text x="24" y="13" class="item-text">HTTP/S &amp; Diagnostics</text>
+  </g>
+</g>
+
+<!-- Card 7: BACKEND & PYTHON -->
+<g transform="translate(292, 440)">
+  <rect width="230" height="250" class="glass-card" stroke="#10b981" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#10b981" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#10b981" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#10b981">BACKEND &amp; TOOLS</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <path d="M3,11 Q8,15 13,11 L12,6 L4,6 Z" fill="none" stroke="#10b981" stroke-width="1.4"/>
+    <path d="M5,4 Q6,1 8,4" stroke="#10b981" stroke-width="1.2" fill="none"/>
+    <text x="24" y="13" class="item-text">Java 17 &amp; Spring Boot</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <path d="M2,8 C2,4 5,4 8,4 C11,4 14,4 14,8 C14,11 11,11 8,11 C5,11 2,11 2,14" stroke="#10b981" stroke-width="1.4" fill="none"/>
+    <circle cx="5" cy="6" r="1" fill="#10b981"/>
+    <text x="24" y="13" class="item-text">Python &amp; Boto3 SDK</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <rect x="1" y="4" width="14" height="10" rx="2" fill="none" stroke="#10b981" stroke-width="1.4"/>
+    <circle cx="5" cy="9" r="1.5" fill="#10b981"/>
+    <circle cx="11" cy="9" r="1.5" fill="#10b981"/>
+    <text x="24" y="13" class="item-text">RESTful Microservices</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <circle cx="8" cy="9" r="6" fill="none" stroke="#10b981" stroke-width="1.4"/>
+    <rect x="6" y="7" width="4" height="4" rx="1" fill="#10b981"/>
+    <text x="24" y="13" class="item-text">Git &amp; GitOps Workflows</text>
+  </g>
+</g>
+
+<!-- Card 8: DATABASES & STORAGE -->
+<g transform="translate(544, 440)">
+  <rect width="230" height="250" class="glass-card" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#8b5cf6" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#8b5cf6">DATABASES &amp; STORAGE</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <ellipse cx="8" cy="4" rx="7" ry="2.5" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <path d="M1,4 L1,9 C1,11.5 15,11.5 15,9 L15,4" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <path d="M1,9 L1,14 C1,16.5 15,16.5 15,14 L15,9" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <text x="24" y="13" class="item-text">PostgreSQL Database</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <ellipse cx="8" cy="4" rx="7" ry="2.5" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <path d="M1,4 L1,13 C1,15.5 15,15.5 15,13 L15,4" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <text x="24" y="13" class="item-text">MySQL Database</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <rect x="2" y="3" width="12" height="12" rx="2" fill="none" stroke="#8b5cf6" stroke-width="1.4"/>
+    <line x1="5" y1="7" x2="11" y2="7" stroke="#8b5cf6" stroke-width="1.2"/>
+    <line x1="5" y1="11" x2="11" y2="11" stroke="#8b5cf6" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">Amazon EBS Snapshots</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <polygon points="8,2 14,5 14,12 8,15 2,12 2,5" fill="none" stroke="#8b5cf6" stroke-width="1.3"/>
+    <text x="24" y="13" class="item-text">Schema &amp; SQL Tuning</text>
+  </g>
+</g>
+
+<!-- Card 9: PROCESS & ITIL -->
+<g transform="translate(796, 440)">
+  <rect width="230" height="250" class="glass-card" stroke="#14b8a6" stroke-opacity="0.45"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="#14b8a6" opacity="0.3"/>
+  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#14b8a6" stroke-width="2"/>
+  <text x="38" y="35" class="subtitle" fill="#14b8a6">PROCESS &amp; ITIL</text>
+  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g transform="translate(18, 68)">
+    <rect x="1" y="3" width="14" height="11" rx="2" fill="none" stroke="#14b8a6" stroke-width="1.4"/>
+    <path d="M5,3 L5,14" stroke="#14b8a6" stroke-width="1.2" stroke-dasharray="1 1"/>
+    <text x="24" y="13" class="item-text">Ticket Management</text>
+  </g>
+  <g transform="translate(18, 108)">
+    <circle cx="8" cy="9" r="6" fill="none" stroke="#14b8a6" stroke-width="1.4"/>
+    <line x1="8" y1="5" x2="8" y2="9" stroke="#14b8a6" stroke-width="1.4"/>
+    <line x1="8" y1="9" x2="11" y2="9" stroke="#14b8a6" stroke-width="1.4"/>
+    <text x="24" y="13" class="item-text">SLA Adherence</text>
+  </g>
+  <g transform="translate(18, 148)">
+    <path d="M2,9 A6,6 0 1,1 14,9" fill="none" stroke="#14b8a6" stroke-width="1.4"/>
+    <polygon points="14,6 14,10 10,10" fill="#14b8a6"/>
+    <text x="24" y="13" class="item-text">ITIL &amp; Change Mgmt</text>
+  </g>
+  <g transform="translate(18, 188)">
+    <rect x="3" y="2" width="10" height="14" rx="2" fill="none" stroke="#14b8a6" stroke-width="1.4"/>
+    <line x1="5" y1="6" x2="11" y2="6" stroke="#14b8a6" stroke-width="1.2"/>
+    <line x1="5" y1="9" x2="11" y2="9" stroke="#14b8a6" stroke-width="1.2"/>
+    <text x="24" y="13" class="item-text">SOPs &amp; Runbook Docs</text>
+  </g>
+</g>
+
+<!-- Card 10: AGENTIC & AI -->
+<g transform="translate(1048, 440)">
+  <rect width="230" height="250" class="glass-card" stroke="#c084fc" stroke-opacity="0.45"/>
   <rect x="18" y="24" width="12" height="12" rx="3" fill="#c084fc" opacity="0.3"/>
   <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#c084fc" stroke-width="2"/>
   <text x="38" y="35" class="subtitle" fill="#c084fc">AGENTIC &amp; AI</text>
@@ -83,297 +371,19 @@
     <text x="24" y="13" class="item-text">Agentic AI Workflows</text>
   </g>
   <g transform="translate(18, 108)">
-    <path d="M8,1 L10,6 L15,8 L10,10 L8,15 L6,10 L1,8 L6,6 Z" fill="#c084fc"/>
-    <text x="24" y="13" class="item-text">Generative AI</text>
-  </g>
-  <g transform="translate(18, 148)">
     <circle cx="8" cy="9" r="7" fill="none" stroke="#c084fc" stroke-width="1.6"/>
     <path d="M5,9 L7,11 L11,7" stroke="#c084fc" stroke-width="1.6" fill="none"/>
     <text x="24" y="13" class="item-text">Autonomous Agents</text>
   </g>
-  <g transform="translate(18, 188)">
+  <g transform="translate(18, 148)">
     <rect x="1" y="2" width="14" height="14" rx="2" fill="none" stroke="#c084fc" stroke-width="1.6"/>
     <line x1="4" y1="6" x2="12" y2="6" stroke="#c084fc" stroke-width="1.4"/>
     <line x1="4" y1="10" x2="9" y2="10" stroke="#c084fc" stroke-width="1.4"/>
     <text x="24" y="13" class="item-text">Prompt Engineering</text>
   </g>
-</g>
-
-<!-- Card 2: FRONTEND -->
-<g transform="translate(292, 145)">
-  <rect width="230" height="250" class="glass-card" stroke="#38bdf8" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#38bdf8" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#38bdf8">FRONTEND</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <ellipse cx="8" cy="9" rx="7" ry="2.5" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
-    <ellipse cx="8" cy="9" rx="7" ry="2.5" fill="none" stroke="#38bdf8" stroke-width="1.4" transform="rotate(60 8 9)"/>
-    <ellipse cx="8" cy="9" rx="7" ry="2.5" fill="none" stroke="#38bdf8" stroke-width="1.4" transform="rotate(120 8 9)"/>
-    <circle cx="8" cy="9" r="1.6" fill="#38bdf8"/>
-    <text x="24" y="13" class="item-text">React.js (SPA Arch)</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <rect x="1" y="2" width="14" height="14" rx="2" fill="#F7DF1E" fill-opacity="0.2" stroke="#F7DF1E" stroke-width="1.4"/>
-    <text x="8" y="13" font-size="9" font-weight="900" fill="#F7DF1E" text-anchor="middle">JS</text>
-    <text x="24" y="13" class="item-text">JavaScript (ES6+)</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <rect x="1" y="2" width="14" height="14" rx="2" fill="#3178C6" fill-opacity="0.2" stroke="#3178C6" stroke-width="1.4"/>
-    <text x="8" y="13" font-size="9" font-weight="900" fill="#38BDF8" text-anchor="middle">TS</text>
-    <text x="24" y="13" class="item-text">TypeScript</text>
-  </g>
   <g transform="translate(18, 188)">
-    <path d="M2,2 L14,2 L12,15 L8,17 L4,15 Z" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">HTML5 / CSS3 / Boot</text>
-  </g>
-</g>
-
-<!-- Card 3: BACKEND & APIS -->
-<g transform="translate(544, 145)">
-  <rect width="230" height="250" class="glass-card" stroke="#34d399" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#34d399" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#34d399" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#34d399">BACKEND &amp; APIS</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <path d="M3,11 Q8,15 13,11 L12,6 L4,6 Z" fill="none" stroke="#34d399" stroke-width="1.4"/>
-    <path d="M5,4 Q6,1 8,4" stroke="#34d399" stroke-width="1.2" fill="none"/>
-    <path d="M10,4 Q11,1 12,4" stroke="#34d399" stroke-width="1.2" fill="none"/>
-    <text x="24" y="13" class="item-text">Java (Core &amp; Adv)</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <path d="M2,14 C0,5 6,-2 15,-2 C15,-2 17,7 6,15 Z" fill="#34d399" fill-opacity="0.25" stroke="#34d399" stroke-width="1.3" transform="scale(0.8)"/>
-    <text x="24" y="13" class="item-text">Spring Boot</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <rect x="1" y="4" width="14" height="10" rx="2" fill="none" stroke="#34d399" stroke-width="1.4"/>
-    <circle cx="5" cy="9" r="1.5" fill="#34d399"/>
-    <circle cx="11" cy="9" r="1.5" fill="#34d399"/>
-    <text x="24" y="13" class="item-text">RESTful APIs &amp; HTTP/S</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <circle cx="8" cy="9" r="6" fill="none" stroke="#34d399" stroke-width="1.4"/>
-    <rect x="6" y="7" width="4" height="4" rx="1" fill="#34d399"/>
-    <text x="24" y="13" class="item-text">JWT Authentication</text>
-  </g>
-</g>
-
-<!-- Card 4: DATABASES & STORAGE -->
-<g transform="translate(796, 145)">
-  <rect width="230" height="250" class="glass-card" stroke="#818cf8" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#818cf8" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#818cf8" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#818cf8">DATABASES</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <ellipse cx="8" cy="4" rx="7" ry="2.5" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <path d="M1,4 L1,13 C1,15.5 15,15.5 15,13 L15,4" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">MySQL Database</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <ellipse cx="8" cy="4" rx="7" ry="2.5" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <path d="M1,4 L1,9 C1,11.5 15,11.5 15,9 L15,4" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <path d="M1,9 L1,14 C1,16.5 15,16.5 15,14 L15,9" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">PostgreSQL</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <path d="M8,1 L12,8 L9,15 L3,10 Z" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Firebase Realtime</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <path d="M3,3 L13,3 L13,15 L3,15 Z" fill="none" stroke="#818cf8" stroke-width="1.4"/>
-    <line x1="5" y1="7" x2="11" y2="7" stroke="#818cf8" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">Hibernate ORM / SQL</text>
-  </g>
-</g>
-
-<!-- Card 5: CLOUD & DEVOPS -->
-<g transform="translate(1048, 145)">
-  <rect width="230" height="250" class="glass-card" stroke="#fb923c" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#fb923c" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#fb923c" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#fb923c">CLOUD &amp; DEVOPS</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <path d="M3,11 C2,9 3,6 6,6 C7,4 10,4 11,5 C13,4 15,6 15,8 C16,9 15,12 13,12 L3,12 Z" fill="none" stroke="#fb923c" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">AWS Cloud (Inter.)</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <path d="M1,10 Q6,15 15,10 Q14,6 7,6 Z" fill="none" stroke="#fb923c" stroke-width="1.4"/>
-    <rect x="5" y="4" width="2" height="2" fill="#fb923c"/>
-    <rect x="8" y="4" width="2" height="2" fill="#fb923c"/>
-    <text x="24" y="13" class="item-text">Docker Containers</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <circle cx="4" cy="5" r="2" fill="#fb923c"/>
-    <circle cx="12" cy="5" r="2" fill="#fb923c"/>
-    <circle cx="8" cy="13" r="2" fill="#fb923c"/>
-    <line x1="4" y1="5" x2="8" y2="13" stroke="#fb923c" stroke-width="1.2"/>
-    <line x1="12" y1="5" x2="8" y2="13" stroke="#fb923c" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">GitHub Actions CI/CD</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <circle cx="4" cy="9" r="2" fill="#fb923c"/>
-    <circle cx="12" cy="5" r="2" fill="#fb923c"/>
-    <circle cx="12" cy="13" r="2" fill="#fb923c"/>
-    <path d="M4,9 L12,5 M4,9 L12,13" stroke="#fb923c" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">Git / GitHub / Maven</text>
-  </g>
-</g>
-
-<!-- ════════════════════════ ROW 2 (y = 440) ════════════════════════ -->
-
-<!-- Card 6: TESTING & QA -->
-<g transform="translate(40, 440)">
-  <rect width="230" height="250" class="glass-card" stroke="#f87171" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#f87171" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#f87171" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#f87171">TESTING &amp; QA</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <path d="M8,1 L14,4 L14,9 C14,13 8,16 8,16 C8,16 2,13 2,9 L2,4 Z" fill="none" stroke="#f87171" stroke-width="1.4"/>
-    <path d="M5,8 L7,10 L11,6" stroke="#f87171" stroke-width="1.4" fill="none"/>
-    <text x="24" y="13" class="item-text">JUnit Unit Testing</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <polygon points="8,1 15,5 15,13 8,17 1,13 1,5" fill="none" stroke="#f87171" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Postman API Testing</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <circle cx="8" cy="9" r="6" fill="none" stroke="#f87171" stroke-width="1.4"/>
-    <circle cx="8" cy="9" r="2.5" fill="#f87171"/>
-    <text x="24" y="13" class="item-text">Chrome DevTools</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <polygon points="8,2 10,7 15,7 11,10 13,15 8,12 3,15 5,10 1,7 6,7" fill="none" stroke="#f87171" stroke-width="1.3"/>
-    <text x="24" y="13" class="item-text">Lighthouse Audit</text>
-  </g>
-</g>
-
-<!-- Card 7: OPTIMIZATION -->
-<g transform="translate(292, 440)">
-  <rect width="230" height="250" class="glass-card" stroke="#22d3ee" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#22d3ee" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#22d3ee" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#22d3ee">REACT OPTIMIZATION</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <path d="M4,9 Q8,2 12,9 Q8,16 4,9" stroke="#22d3ee" stroke-width="1.4" fill="none"/>
-    <text x="24" y="13" class="item-text">Custom React Hooks</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <circle cx="8" cy="9" r="6" fill="none" stroke="#22d3ee" stroke-width="1.4"/>
-    <line x1="8" y1="5" x2="8" y2="9" stroke="#22d3ee" stroke-width="1.4"/>
-    <line x1="8" y1="9" x2="11" y2="9" stroke="#22d3ee" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Lazy Loading Modules</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <rect x="2" y="3" width="12" height="12" rx="2" fill="none" stroke="#22d3ee" stroke-width="1.4"/>
-    <text x="8" y="12" font-size="8" font-weight="bold" fill="#22d3ee" text-anchor="middle">M</text>
-    <text x="24" y="13" class="item-text">React Memoisation</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <path d="M2,9 L6,9 M10,9 L14,9 M6,5 L10,13 M10,5 L6,13" stroke="#22d3ee" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Code Splitting &amp; Perf</text>
-  </g>
-</g>
-
-<!-- Card 8: PROTOCOLS & DATA -->
-<g transform="translate(544, 440)">
-  <rect width="230" height="250" class="glass-card" stroke="#facc15" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#facc15" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#facc15" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#facc15">SYSTEM PROTOCOLS</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <rect x="2" y="4" width="12" height="10" rx="2" fill="none" stroke="#facc15" stroke-width="1.4"/>
-    <line x1="5" y1="9" x2="11" y2="9" stroke="#facc15" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">HTTP / HTTPS Protocols</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <text x="8" y="13" font-size="10" font-weight="900" fill="#facc15" text-anchor="middle">{ }</text>
-    <text x="24" y="13" class="item-text">JSON Data Contracts</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <path d="M2,9 L7,4 L12,9 L8,9 L8,14 L6,14 L6,9 Z" fill="#facc15" fill-opacity="0.2" stroke="#facc15" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">API Call Optimization</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <circle cx="8" cy="9" r="6" fill="none" stroke="#facc15" stroke-width="1.4"/>
-    <line x1="8" y1="6" x2="8" y2="10" stroke="#facc15" stroke-width="1.4"/>
-    <circle cx="8" cy="12" r="0.8" fill="#facc15"/>
-    <text x="24" y="13" class="item-text">Error Pipelines</text>
-  </g>
-</g>
-
-<!-- Card 9: ENGINEERING PRACTICES -->
-<g transform="translate(796, 440)">
-  <rect width="230" height="250" class="glass-card" stroke="#a78bfa" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#a78bfa" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#a78bfa">METHODOLOGY</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <path d="M2,9 A6,6 0 1,1 14,9" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-    <polygon points="14,6 14,10 10,10" fill="#a78bfa"/>
-    <text x="24" y="13" class="item-text">Agile &amp; Scrum Sprints</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <rect x="2" y="2" width="12" height="14" rx="2" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-    <line x1="5" y1="6" x2="11" y2="6" stroke="#a78bfa" stroke-width="1.2"/>
-    <line x1="5" y1="9" x2="11" y2="9" stroke="#a78bfa" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">Software SDLC Lifecycle</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <circle cx="8" cy="9" r="6" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-    <path d="M8,4 L8,14 M4,9 L14,9" stroke="#a78bfa" stroke-width="1.2"/>
-    <text x="24" y="13" class="item-text">System Debugging</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <path d="M4,2 L12,2 L12,16 L4,16 Z" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Application Docs &amp; Flow</text>
-  </g>
-</g>
-
-<!-- Card 10: COLLABORATION -->
-<g transform="translate(1048, 440)">
-  <rect width="230" height="250" class="glass-card" stroke="#5eead4" stroke-opacity="0.4"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="#5eead4" opacity="0.3"/>
-  <rect x="18" y="24" width="12" height="12" rx="3" fill="none" stroke="#5eead4" stroke-width="2"/>
-  <text x="38" y="35" class="subtitle" fill="#5eead4">COLLABORATION</text>
-  <line x1="18" y1="52" x2="212" y2="52" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <g transform="translate(18, 68)">
-    <circle cx="4" cy="5" r="2" fill="#5eead4"/>
-    <circle cx="12" cy="13" r="2" fill="#5eead4"/>
-    <path d="M4,7 L4,13 L10,13" fill="none" stroke="#5eead4" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Git Feature Branching</text>
-  </g>
-  <g transform="translate(18, 108)">
-    <circle cx="4" cy="5" r="2" fill="#5eead4"/>
-    <circle cx="4" cy="13" r="2" fill="#5eead4"/>
-    <path d="M4,7 L4,11 M8,9 L12,9" stroke="#5eead4" stroke-width="1.4"/>
-    <text x="24" y="13" class="item-text">Pull Request Reviews</text>
-  </g>
-  <g transform="translate(18, 148)">
-    <circle cx="6" cy="6" r="2.5" fill="#5eead4"/>
-    <circle cx="11" cy="6" r="2.5" fill="#5eead4"/>
-    <path d="M3,14 Q8,11 13,14" stroke="#5eead4" stroke-width="1.4" fill="none"/>
-    <text x="24" y="13" class="item-text">Cross-Functional Sync</text>
-  </g>
-  <g transform="translate(18, 188)">
-    <rect x="2" y="3" width="12" height="12" rx="2" fill="none" stroke="#5eead4" stroke-width="1.4"/>
-    <path d="M5,9 L7,11 L11,7" stroke="#5eead4" stroke-width="1.4" fill="none"/>
-    <text x="24" y="13" class="item-text">Production Deploy</text>
+    <path d="M8,1 L10,6 L15,8 L10,10 L8,15 L6,10 L1,8 L6,6 Z" fill="#c084fc"/>
+    <text x="24" y="13" class="item-text">Oracle Agentic AI</text>
   </g>
 </g>
 

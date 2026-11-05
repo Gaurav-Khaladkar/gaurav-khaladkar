@@ -5,14 +5,14 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img width="100%" src="./hero.svg?v=2" alt="Gaurav Khaladkar Hero Section" />
+  <img width="100%" src="./hero.svg?v=3" alt="Gaurav Khaladkar Hero Section" />
 </a>
 
 <br/>
 
 <!-- Dynamic Typing SVG Header -->
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Software+Developer+%7C+AI+%26+Agentic+AI+Specialist;Master+of+Computer+Science+(SPPU+2024);React.js+Frontend+%2B+Java+Spring+Boot+Backend;Oracle+Agentic+AI+Foundations+Associate+(2026);Building+Autonomous%2C+Scalable+%26+Resilient+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Associate+Engineer+%7C+Linux+%26+Cloud+DevOps;AWS+(EC2%2C+EKS%2C+Lambda)+%2B+Terraform+%2B+CI%2FCD;Docker%2C+Kubernetes%2C+Helm+%2B+Prometheus+%26+Grafana;Java+Spring+Boot+%2B+Python+Boto3+%2B+REST+APIs;Oracle+Agentic+AI+%2B+AWS+Cloud+Practitioner" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -55,23 +55,28 @@
 ```yaml
 name: Gaurav Khaladkar
 primary_titles:
-  - Software Developer
-  - AI & Agentic AI Specialist
-  - React.js Frontend Architect
-  - Java & Spring Boot Backend Engineer
+  - Associate Engineer (Linux, Cloud & DevOps)
+  - Linux System Administrator (Infrastructure Health & Monitoring)
+  - Cloud & DevOps Engineer (AWS, Terraform, Kubernetes, CI/CD)
+  - Software & Backend Engineer (Java, Spring Boot, Python & REST APIs)
+  - AI & Agentic AI Specialist (Oracle Certified)
 education:
   - degree: Master of Computer Science (M.C.S.)
     university: Savitribai Phule Pune University (2024)
   - degree: Bachelor of Computer Science (B.C.S.)
     institution: H.V. Desai College, Pune University (2022)
 credentials:
-  - Oracle Certified: Agentic AI Foundations Associate (2026)
+  - AWS Certified Cloud Practitioner (Amazon Web Services)
+  - Oracle Certified Foundations Associate: Agentic AI (2026 – 2028)
   - Accenture Nordics: Developer Job Simulation
 industry_experience:
-  company: GTL Software Pvt. Ltd., Pune, Maharashtra
-  tenure: Jan 2024 – Jun 2024
-  role: Software Developer (Frontend & REST APIs in Agile Sprints)
-core_philosophy: "Combining solid software engineering with AI-powered features and automation 🚀"
+  - company: Mentore Solution
+    tenure: 1 Year
+    role: Linux System Administrator (Server Health Monitoring, Incident Response & SLA Escalation)
+  - company: GTL Software Pvt. Ltd., Pune, Maharashtra
+    tenure: Jan 2024 – Jun 2024
+    role: Software Developer Intern (REST APIs, Dynamic Interfaces & Agile Sprints)
+core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipelines, and high-performance software systems 🚀"
 ```
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -82,7 +87,7 @@ core_philosophy: "Combining solid software engineering with AI-powered features 
 <!-- ██              TECH STACK — FUTURISTIC ARSENAL                  ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./tech_stack.svg?v=2" alt="Tech Stack" />
+<img width="100%" src="./tech_stack.svg?v=3" alt="Tech Stack" />
 
 </div>
 
@@ -94,25 +99,43 @@ core_philosophy: "Combining solid software engineering with AI-powered features 
 
 | Domain | Technologies, Frameworks &amp; Protocols |
 | :--- | :--- |
-| **Artificial Intelligence** | `Agentic AI Workflows`, `Generative AI`, `AI Agents`, `Prompt Engineering`, `LLM Concepts (self-directed)` |
-| **Frontend Development** | `React.js`, `JavaScript (ES6+)`, `TypeScript`, `HTML5`, `CSS3`, `Bootstrap`, `Responsive Web Design` |
-| **Backend &amp; APIs** | `Java`, `Spring Boot`, `REST APIs`, `HTTP / HTTPS`, `JSON`, `JWT Authentication`, `Hibernate ORM` |
-| **Databases &amp; Storage** | `MySQL`, `PostgreSQL`, `Firebase Realtime`, `SQL Queries &amp; Schema Optimization` |
-| **Cloud &amp; DevOps** | `AWS (Intermediate)`, `Docker Containers`, `GitHub Actions CI/CD`, `Git &amp; GitHub`, `Apache Maven` |
-| **Testing &amp; Quality** | `JUnit`, `Postman`, `Chrome DevTools`, `Lighthouse Audit`, `VS Code` |
-| **Performance Engineering** | `Custom React Hooks`, `Lazy Loading`, `Memoisation`, `Code Splitting`, `API Call Optimization` |
-| **Practices &amp; Delivery** | `Agile &amp; Scrum Sprints`, `SDLC Lifecycle`, `Documentation`, `Troubleshooting`, `Cross-Functional Collaboration` |
+| **Linux Administration** | `Linux Server Administration`, `User & Permission Management (chmod, chown, sudo)`, `Service Management (systemd)`, `Log Analysis (/var/log, journalctl)`, `Package Management (apt, yum, dnf)`, `Linux CLI & Bash Scripting` |
+| **Monitoring & Troubleshooting** | `Prometheus`, `Grafana`, `AWS CloudWatch (Metrics & Alarms)`, `Server Health Monitoring (CPU, Memory, Disk, Services, Connectivity)`, `First-Level Troubleshooting`, `Root-Cause Analysis (RCA)`, `SLA-Based L2/L3 Escalation` |
+| **Cloud Computing (AWS)** | `AWS (Lambda, EventBridge, EC2, EBS, IAM Least-Privilege, CloudWatch, VPC, EKS)`, `Serverless Architecture`, `Cloud Cost Optimization (FinOps)`, `AWS Certified Cloud Practitioner` |
+| **Infrastructure as Code & CI/CD** | `Terraform`, `Jenkins Declarative Pipelines`, `GitHub Actions Workflows`, `Apache Maven`, `SonarQube Quality Gates`, `Trivy Security Scanning` |
+| **Containers & Orchestration** | `Docker (Multi-Stage Hardened Builds)`, `Docker Compose`, `Kubernetes (K8s Manifests, HPA, Ingress, Network Policy)`, `Helm 3 Charts` |
+| **Networking & Diagnostics** | `TCP/IP`, `DNS`, `DHCP`, `Ports & Protocols`, `ping`, `traceroute`, `netstat`, `nslookup`, `HTTP / HTTPS Protocols` |
+| **Ticketing & ITIL Process** | `Incident & Service Request Handling`, `Ticket Management`, `SLA Adherence`, `ITIL Practices`, `Change Management`, `Standard Operating Procedures (SOPs)`, `Runbooks & Technical Documentation` |
+| **Programming, APIs & Tools** | `Python`, `Boto3 (AWS SDK)`, `Java 17/21`, `Spring Boot 3`, `FastAPI`, `REST APIs`, `JSON Data Contracts`, `Git & GitHub`, `MySQL`, `PostgreSQL` |
+| **Artificial Intelligence** | `Oracle Certified Agentic AI Foundations Associate`, `Agentic AI Workflows`, `Generative AI`, `AI Agents`, `Prompt Engineering` |
+| **Frontend & UI Engineering** | `React.js (React 18/19)`, `JavaScript (ES6+)`, `TypeScript`, `HTML5`, `CSS3`, `Bootstrap`, `Tailwind CSS`, `Responsive Web Design` |
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>🐧 Professional Experience // Linux System Administrator — Mentore Solution</b></summary>
+<br/>
+
+- 🏢 **Company:** Mentore Solution
+- 💼 **Role:** Linux System Administrator (1 Year)
+- ⚙️ **Key Contributions:**
+  - **Server Health Monitoring:** Proactively monitored Linux server health (CPU, memory, disk space, active daemons, network connectivity) and responded to infrastructure alerts, incidents, and service requests.
+  - **Troubleshooting & SLA Escalation:** Executed first-level troubleshooting for server/daemon incidents; escalated complex issues to L2/L3 senior engineers within SLA guidelines with comprehensive diagnostic notes.
+  - **Routine Administration:** Managed user accounts, groups, and POSIX permissions; orchestrated service lifecycles (systemd start/stop/restart/reload); inspected logs and deployed package updates.
+  - **Runbooks & ITIL Change Management:** Followed standard operating procedures (SOPs), ITIL service management workflows, and change control procedures; coordinated with Network, Storage, Backup, and Application teams.
 
 </details>
 
 <br/>
 
 <details>
-<summary><b>💼 Professional Experience Deep-Dive // GTL Software Pvt. Ltd.</b></summary>
+<summary><b>💼 Professional Experience // Software Developer Intern — GTL Software Pvt. Ltd.</b></summary>
 <br/>
 
 - 🏢 **Company:** GTL Software Pvt. Ltd., Pune, Maharashtra
-- 💼 **Role:** Software Developer (Jan 2024 – Jun 2024)
+- 💼 **Role:** Software Developer Intern (Jan 2024 – Jun 2024)
 - ⚙️ **Key Contributions:**
   - Built and configured responsive frontend features from business requirements using JavaScript and modern web technologies.
   - Integrated REST APIs over HTTP/HTTPS, consumed backend services, and rendered dynamic data with comprehensive error handling.
@@ -158,6 +181,7 @@ core_philosophy: "Combining solid software engineering with AI-powered features 
 | :--- | :--- | :--- | :--- |
 | **[`java-devops-enterprise-cicd`](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd)** | `Java 17 LTS` `Spring Boot 3` `Kubernetes v1.30` `AWS EKS` `Terraform` `Helm 3` `Jenkins` `SonarQube` `Trivy` | 13-stage automated CI/CD pipeline, zero-trust network policies, multi-stage hardened Docker runtime, non-root execution (UID 1001). | [Explore Pipeline ↗](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd) • [Docs ↗](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd#readme) |
 | **[`aws-cost-optimization-automation`](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation)** | `Python` `AWS Lambda` `EventBridge` `CloudWatch` `Amazon EC2/EBS` `FinOps Governance` `Terraform` | Automated serverless FinOps guardrail purging stale orphan EBS snapshots; eliminates wasted cloud spend with granular IAM policies. | [View Automation ↗](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation) • [Runbook ↗](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation#readme) |
+| **[`linux-server-health-monitor`](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor)** | `Bash Shell Scripting` `Linux CLI` `systemd` `Cron Jobs` `Log Aggregation` `Alerting Engine` | Production Linux operations monitoring suite tracking CPU, RAM, disk thresholds, and daemon statuses with automated recovery and alerting. | [View Scripts ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor) • [Runbook ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor#readme) |
 
 <br/>
 
@@ -182,10 +206,11 @@ core_philosophy: "Combining solid software engineering with AI-powered features 
 
 <br/>
 
-### 🎓 Domain IV: Enterprise Academic LMS & E-Commerce Platforms
+### 🎓 Domain IV: Enterprise Multi-Service, Academic LMS & E-Commerce Platforms
 
 | System / Repository | Architecture & Core Technologies | Enterprise Impact & Key Metrics | Direct Access |
 | :--- | :--- | :--- | :--- |
+| **[`Terravoyage-tourism-platform`](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform)** | `Java 17` `Spring Boot 3.2` `React 19` `FastAPI (Python)` `PostgreSQL` `Docker Compose` `JWT Security` | Multi-service enterprise booking platform with Spring Boot core API, FastAPI AI trip copilot, JWT RBAC, dynamic reservations & Swagger API specs. | [Explore TerraVoyage ↗](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform) • [Architecture ↗](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform#readme) |
 | **[`MicroCampus`](https://github.com/Gaurav-Khaladkar/MicroCampus)** | `TypeScript 5.9` `Node.js 20` `Express 4.22` `MongoDB Mongoose` `JWT RBAC` `Postman API Suite` | Academic campus LMS engine managing role-based access (Admin, Faculty, Student), syllabus courses, Multer lecture note uploads, and quizzes. | [API Gateway ↗](https://github.com/Gaurav-Khaladkar/MicroCampus) • [Postman Suite ↗](https://github.com/Gaurav-Khaladkar/MicroCampus#readme) |
 | **[`Bookshop`](https://github.com/Gaurav-Khaladkar/Bookshop)** | `React 18` `Express 5` `MySQL 8` `Bcrypt` `JWT Security` `Multer File Storage` | Full-stack marketplace (BookHub) with dynamic catalog search, multipart cover image uploads, cart validation, and relational transaction safety. | [Visit Bookstore ↗](https://github.com/Gaurav-Khaladkar/Bookshop) • [Database Specs ↗](https://github.com/Gaurav-Khaladkar/Bookshop#readme) |
 
@@ -203,12 +228,12 @@ core_philosophy: "Combining solid software engineering with AI-powered features 
 
 <div align="center">
   <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/oracle_agentic_ai.svg?v=2" alt="Oracle Agentic AI Foundations"/></a>&nbsp;
-  <a href="https://www.theforage.com/" target="_blank"><img width="32%" src="./certs/accenture_nordics.svg?v=2" alt="Accenture Nordics Simulation"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=2" alt="Spring Boot &amp; REST APIs"/></a>
+  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/aws_cloud_practitioner.svg?v=2" alt="AWS Certified Cloud Practitioner"/></a>&nbsp;
+  <a href="https://www.theforage.com/" target="_blank"><img width="32%" src="./certs/accenture_nordics.svg?v=2" alt="Accenture Nordics Simulation"/></a>
   <br/><br/>
-  <a href="https://github.com/Gaurav-Khaladkar/ai-chat-workbench" target="_blank"><img width="32%" src="./certs/react_frontend.svg?v=2" alt="Advanced React.js"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/MicroCampus" target="_blank"><img width="32%" src="./certs/jwt_security.svg?v=2" alt="JWT Auth &amp; Security"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform" target="_blank"><img width="32%" src="./certs/sql_database.svg?v=2" alt="Relational SQL &amp; Optimization"/></a>
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=2" alt="Spring Boot &amp; REST APIs"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform" target="_blank"><img width="32%" src="./certs/jwt_security.svg?v=2" alt="JWT Auth &amp; Security"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/ai-chat-workbench" target="_blank"><img width="32%" src="./certs/react_frontend.svg?v=2" alt="Advanced React.js"/></a>
 </div>
 
 <br/>
