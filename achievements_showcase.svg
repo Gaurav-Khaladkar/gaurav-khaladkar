@@ -1,0 +1,197 @@
+<svg viewBox="0 0 1200 610" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gaurav Khaladkar — Engineering Achievements, Career Milestones &amp; GitHub Badges">
+  <defs>
+    <radialGradient id="ach-bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#08152b"/>
+      <stop offset="60%" stop-color="#040b18"/>
+      <stop offset="100%" stop-color="#01040b"/>
+    </radialGradient>
+    <linearGradient id="ach-head" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="ach-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.015"/>
+    </linearGradient>
+    <pattern id="ach-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="ach-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="ach-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', Inter, Roboto, Arial, sans-serif; }
+    .card { fill: url(#ach-card); stroke-width: 1.5; rx: 14; }
+    .c-tag { font-size: 10.5px; font-weight: 800; letter-spacing: 0.8px; }
+    .c-title { font-size: 15.5px; font-weight: 800; fill: #F8FAFC; }
+    .c-desc { font-size: 12px; fill: #CBD5E1; }
+    .c-meta { font-size: 10.5px; font-weight: 700; }
+  </style>
+
+  <!-- Canvas -->
+  <rect width="1200" height="610" rx="20" fill="url(#ach-bg)"/>
+  <rect width="1200" height="610" rx="20" fill="url(#ach-grid)"/>
+  <rect x="1.5" y="1.5" width="1197" height="607" rx="19" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Ambient Auroras -->
+  <circle cx="220" cy="140" r="220" fill="#F59E0B" opacity="0.08" filter="url(#ach-blur)"/>
+  <circle cx="960" cy="460" r="240" fill="#C084FC" opacity="0.09" filter="url(#ach-blur)"/>
+
+  <!-- Header -->
+  <text x="48" y="52" class="mono" font-size="23" font-weight="800" fill="url(#ach-head)" filter="url(#ach-glow)">
+    &gt; ACHIEVEMENTS &amp; ENGINEERING IMPACT
+  </text>
+  <text x="48" y="76" class="mono" font-size="12" fill="#94A3B8">
+    // Career Progression, Enterprise CloudOps Delivery, Certifications &amp; GitHub Achievements
+  </text>
+  <circle cx="888" cy="46" r="5" fill="#FBBF24"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="902" y="50" class="mono" font-size="11.5" font-weight="700" fill="#FDE68A">6 MILESTONES + 4 GITHUB BADGES</text>
+  <line x1="48" y1="92" x2="1152" y2="92" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.4"/>
+
+  <!-- ══════════════ ROW 1 (Y = 112, 3 CARDS x 352px wide, gap 24px) ══════════════ -->
+
+  <!-- Card 1: Career Progression -->
+  <g transform="translate(48, 112)">
+    <rect width="352" height="134" class="card" stroke="#10B981" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#10B981"/>
+    <text x="20" y="28" class="mono c-tag" fill="#34D399">01 // CAREER PROGRESSION</text>
+    <text x="20" y="54" class="sans c-title">Linux SysAdmin -&gt; Cloud Engineer</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Promoted into AWS Cloud Ops at Matfly Solutions</tspan>
+      <tspan x="20" dy="18">running EC2, IAM, S3, VPC, Terraform &amp; CI/CD.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#6EE7B7">2+ YRS TENURE • MATFLY SOLUTIONS</text>
+  </g>
+
+  <!-- Card 2: Oracle Certified Agentic AI -->
+  <g transform="translate(424, 112)">
+    <rect width="352" height="134" class="card" stroke="#C084FC" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#C084FC"/>
+    <text x="20" y="28" class="mono c-tag" fill="#D8B4FE">02 // OFFICIAL CERTIFICATION</text>
+    <text x="20" y="54" class="sans c-title">Oracle Certified: Agentic AI</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Earned Oracle Certified Foundations Associate:</tspan>
+      <tspan x="20" dy="18">Agentic AI &amp; applied it in CloudOps SRE flows.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#E9D5FF">VERIFIED • OCT 2026 – OCT 2028</text>
+  </g>
+
+  <!-- Card 3: 13-Stage DevSecOps CI/CD -->
+  <g transform="translate(800, 112)">
+    <rect width="352" height="134" class="card" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#38BDF8"/>
+    <text x="20" y="28" class="mono c-tag" fill="#38BDF8">03 // DEVSECOPS PIPELINE</text>
+    <text x="20" y="54" class="sans c-title">13-Stage Java CI/CD on AWS EKS</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Automated Jenkins + GitHub Actions with Maven,</tspan>
+      <tspan x="20" dy="18">SonarQube gate, Trivy scan, Docker &amp; Helm 3.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#BAE6FD">TERRAFORM VPC/EKS • PROMETHEUS</text>
+  </g>
+
+  <!-- ══════════════ ROW 2 (Y = 264, 3 CARDS x 352px wide, gap 24px) ══════════════ -->
+
+  <!-- Card 4: Serverless FinOps -->
+  <g transform="translate(48, 264)">
+    <rect width="352" height="134" class="card" stroke="#FF9900" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#FF9900"/>
+    <text x="20" y="28" class="mono c-tag" fill="#FF9900">04 // SERVERLESS FINOPS</text>
+    <text x="20" y="54" class="sans c-title">Automated AWS EBS Cost Guard</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Daily EventBridge + Python/Boto3 Lambda sweeps</tspan>
+      <tspan x="20" dy="18">orphaned snapshots with least-privilege IAM.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#FED7AA">TERRAFORM IAC • CLOUDWATCH AUDIT</text>
+  </g>
+
+  <!-- Card 5: Multi-Service & Agentic SRE -->
+  <g transform="translate(424, 264)">
+    <rect width="352" height="134" class="card" stroke="#22D3EE" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#22D3EE"/>
+    <text x="20" y="28" class="mono c-tag" fill="#22D3EE">05 // OPEN-SOURCE SYSTEMS</text>
+    <text x="20" y="54" class="sans c-title">22 Public Repos • Cloud &amp; AI</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Delivered TerraVoyage (Spring Boot 3 + FastAPI)</tspan>
+      <tspan x="20" dy="18">&amp; CloudOps-AI-Agent with HITL safety gates.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#A5F3FC">DOCKER COMPOSE • RAG • LINUX</text>
+  </g>
+
+  <!-- Card 6: M.C.S. & ITIL SLA -->
+  <g transform="translate(800, 264)">
+    <rect width="352" height="134" class="card" stroke="#F43F5E" stroke-opacity="0.55"/>
+    <rect x="0" y="16" width="4" height="102" rx="2" fill="#F43F5E"/>
+    <text x="20" y="28" class="mono c-tag" fill="#FB7185">06 // ACADEMIC &amp; ITIL OPS</text>
+    <text x="20" y="54" class="sans c-title">M.C.S. '24 &amp; SLA Operations</text>
+    <text x="20" y="78" class="sans c-desc">
+      <tspan x="20" dy="0">Master of Computer Science (SPPU) + 1 yr Linux</tspan>
+      <tspan x="20" dy="18">ITIL SOPs, runbooks &amp; L2/L3 SLA escalation.</tspan>
+    </text>
+    <text x="20" y="120" class="mono c-meta" fill="#FECDD3">PROMETHEUS • GRAFANA • CLOUDWATCH</text>
+  </g>
+
+  <!-- ══════════════ SECTION B: OFFICIAL GITHUB ACHIEVEMENTS (Y = 426) ══════════════ -->
+  <text x="48" y="426" class="mono" font-size="13" font-weight="800" fill="#5EEAD4" letter-spacing="1">
+    OFFICIAL GITHUB PROFILE ACHIEVEMENTS // UNLOCKED ON @GAURAV-KHALADKAR
+  </text>
+
+  <!-- GitHub Achievement 1: Pull Shark -->
+  <g transform="translate(48, 444)">
+    <rect width="262" height="110" class="card" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <circle cx="34" cy="40" r="18" fill="#082442" stroke="#38BDF8" stroke-width="1.6"/>
+    <path d="M26,45 Q34,30 42,45 M34,30 L34,47" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <text x="64" y="38" class="sans" font-size="15" font-weight="800" fill="#F0F9FF">Pull Shark</text>
+    <text x="64" y="56" class="mono" font-size="10.5" fill="#7DD3FC">Merged Pull Requests</text>
+    <rect x="18" y="76" width="226" height="22" rx="6" fill="#082442" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="131" y="91" class="mono" font-size="10.5" font-weight="700" fill="#BAE6FD" text-anchor="middle">UNLOCKED • ACTIVE</text>
+  </g>
+
+  <!-- GitHub Achievement 2: Pair Extraordinaire -->
+  <g transform="translate(328, 444)">
+    <rect width="262" height="110" class="card" stroke="#C084FC" stroke-opacity="0.5"/>
+    <circle cx="34" cy="40" r="18" fill="#1b0e36" stroke="#C084FC" stroke-width="1.6"/>
+    <circle cx="29" cy="36" r="4" fill="none" stroke="#C084FC" stroke-width="1.8"/>
+    <circle cx="39" cy="36" r="4" fill="none" stroke="#E9D5FF" stroke-width="1.8"/>
+    <path d="M23,48 C23,43 35,43 35,48 M33,48 C33,43 45,43 45,48" fill="none" stroke="#C084FC" stroke-width="1.6"/>
+    <text x="64" y="38" class="sans" font-size="15" font-weight="800" fill="#FAF5FF">Pair Extraordinaire</text>
+    <text x="64" y="56" class="mono" font-size="10.5" fill="#D8B4FE">Co-Authored PRs</text>
+    <rect x="18" y="76" width="226" height="22" rx="6" fill="#1b0e36" stroke="#C084FC" stroke-opacity="0.35"/>
+    <text x="131" y="91" class="mono" font-size="10.5" font-weight="700" fill="#E9D5FF" text-anchor="middle">UNLOCKED • ACTIVE</text>
+  </g>
+
+  <!-- GitHub Achievement 3: Quickdraw -->
+  <g transform="translate(608, 444)">
+    <rect width="262" height="110" class="card" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <circle cx="34" cy="40" r="18" fill="#261705" stroke="#F59E0B" stroke-width="1.6"/>
+    <path d="M36,28 L28,41 L34,41 L32,52 L41,39 L35,39 Z" fill="#FBBF24"/>
+    <text x="64" y="38" class="sans" font-size="15" font-weight="800" fill="#FFFBEB">Quickdraw</text>
+    <text x="64" y="56" class="mono" font-size="10.5" fill="#FDE68A">Rapid Issue / PR Close</text>
+    <rect x="18" y="76" width="226" height="22" rx="6" fill="#261705" stroke="#F59E0B" stroke-opacity="0.35"/>
+    <text x="131" y="91" class="mono" font-size="10.5" font-weight="700" fill="#FEF08A" text-anchor="middle">UNLOCKED • ACTIVE</text>
+  </g>
+
+  <!-- GitHub Achievement 4: YOLO -->
+  <g transform="translate(888, 444)">
+    <rect width="264" height="110" class="card" stroke="#10B981" stroke-opacity="0.5"/>
+    <circle cx="34" cy="40" r="18" fill="#06261b" stroke="#10B981" stroke-width="1.6"/>
+    <path d="M27,40 L32,45 L42,33" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="64" y="38" class="sans" font-size="15" font-weight="800" fill="#ECFDF5">YOLO</text>
+    <text x="64" y="56" class="mono" font-size="10.5" fill="#6EE7B7">Direct Ship Velocity</text>
+    <rect x="18" y="76" width="228" height="22" rx="6" fill="#06261b" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="132" y="91" class="mono" font-size="10.5" font-weight="700" fill="#A7F3D0" text-anchor="middle">UNLOCKED • ACTIVE</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="48" y1="572" x2="1152" y2="572" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="48" y="592" class="mono" font-size="11" fill="#64748B">VERIFIED ACHIEVEMENTS // GITHUB.COM/GAURAV-KHALADKAR?TAB=ACHIEVEMENTS</text>
+  <text x="1152" y="592" class="mono" font-size="11" fill="#FDE68A" text-anchor="end">CLOUD ENGINEER • DEVOPS • AGENTIC AI</text>
+</svg>

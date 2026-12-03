@@ -223,6 +223,28 @@ languages: [English, Marathi, Hindi]
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- ██         ACHIEVEMENTS, MILESTONES & GITHUB BADGES              ██ -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<br/>
+<a href="https://github.com/Gaurav-Khaladkar?tab=achievements" target="_blank">
+  <img width="100%" src="./achievements_showcase.svg?v=5" alt="Engineering Achievements, Career Milestones &amp; GitHub Badges" />
+</a>
+
+<br/><br/>
+
+<div align="center">
+  <a href="https://github.com/Gaurav-Khaladkar?achievement=pull-shark&amp;tab=achievements" target="_blank"><img src="https://img.shields.io/badge/GITHUB_BADGE-PULL_SHARK-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=040910" alt="Pull Shark"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar?achievement=pair-extraordinaire&amp;tab=achievements" target="_blank"><img src="https://img.shields.io/badge/GITHUB_BADGE-PAIR_EXTRAORDINAIRE-C084FC?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=040910" alt="Pair Extraordinaire"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar?achievement=quickdraw&amp;tab=achievements" target="_blank"><img src="https://img.shields.io/badge/GITHUB_BADGE-QUICKDRAW-F59E0B?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=040910" alt="Quickdraw"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar?achievement=yolo&amp;tab=achievements" target="_blank"><img src="https://img.shields.io/badge/GITHUB_BADGE-YOLO-10B981?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=040910" alt="YOLO"/></a>
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 <!-- ██              CERTIFICATIONS & CLOUDOPS CLEARANCES             ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
