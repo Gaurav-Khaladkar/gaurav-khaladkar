@@ -1,42 +1,47 @@
 <div align="center">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██          GLACIER.OS DYNAMIC HERO SECTION                      ██ -->
+<!-- ██       CLOUDOPS.OS DYNAMIC HERO SECTION (v5)                   ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<a href="https://github.com/Gaurav-Khaladkar">
-  <img width="100%" src="./hero.svg?v=4" alt="Gaurav Khaladkar Hero Section" />
+<a href="https://gaurav-portfolio-2026.web.app" target="_blank">
+  <img width="100%" src="./hero.svg?v=5" alt="Gaurav Khaladkar — Cloud Engineer, AWS, Terraform, Docker, Kubernetes &amp; CI/CD" />
 </a>
 
 <br/>
 
 <!-- Dynamic Typing SVG Header -->
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Associate+Engineer+%7C+Linux+%26+Cloud+DevOps;AWS+(EC2%2C+EKS%2C+Lambda)+%2B+Terraform+%2B+CI%2FCD;Docker%2C+Kubernetes%2C+Helm+%2B+Prometheus+%26+Grafana;Java+Spring+Boot+%2B+Python+Boto3+%2B+REST+APIs;Oracle+Agentic+AI+Foundations+Associate+(2026)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=22&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=Cloud+Engineer+%40+Matfly+Solutions+%7C+Cloud+%26+DevOps;AWS+(EC2%2C+S3%2C+VPC%2C+IAM%2C+CloudWatch%2C+Lambda%2C+EventBridge%2C+EKS);Terraform+IaC+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Helm+%E2%80%A2+CI%2FCD;Jenkins+%26+GitHub+Actions+%E2%80%A2+SonarQube+%E2%80%A2+Trivy+Security+Scans;Prometheus%2C+Grafana+%26+CloudWatch+%7C+Java%2C+Python+%26+Agentic+AI" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<!-- ══════════════ GLACIER LINK BADGES ══════════════ -->
+<!-- ══════════════ ACTION & CONTACT BADGES ══════════════ -->
 
-<a href="https://www.linkedin.com/in/gaurav-khaladkar/">
-  <img src="https://img.shields.io/badge/🔗_LINKEDIN-0A66C2?style=for-the-badge&amp;logoColor=white&amp;labelColor=040910" alt="LinkedIn"/>
+<a href="https://gaurav-portfolio-2026.web.app" target="_blank">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90_LIVE_PORTFOLIO-10B981?style=for-the-badge&amp;logoColor=white&amp;labelColor=040910" alt="Live Web Portfolio"/>
+</a>&nbsp;
+<a href="https://www.linkedin.com/in/gaurav-khaladkar/" target="_blank">
+  <img src="https://img.shields.io/badge/%F0%9F%94%97_LINKEDIN-0A66C2?style=for-the-badge&amp;logoColor=white&amp;labelColor=040910" alt="LinkedIn"/>
 </a>&nbsp;
 <a href="mailto:gauravkhaldkar2001@gmail.com">
-  <img src="https://img.shields.io/badge/📧_EMAIL-38BDF8?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Email"/>
+  <img src="https://img.shields.io/badge/%F0%9F%93%A7_EMAIL-38BDF8?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Email"/>
 </a>&nbsp;
 <a href="tel:+919527298977">
-  <img src="https://img.shields.io/badge/📞_PHONE-22D3EE?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Phone"/>
+  <img src="https://img.shields.io/badge/%F0%9F%93%9E_+91_9527298977-22D3EE?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Phone"/>
 </a>&nbsp;
 <a href="https://github.com/Gaurav-Khaladkar">
-  <img src="https://img.shields.io/badge/💻_GITHUB-5EEAD4?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB_GITHUB-5EEAD4?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Gaurav-Khaladkar&amp;style=for-the-badge&amp;color=38BDF8&amp;label=SYSTEM+VISITORS&amp;labelColor=040910" alt="Profile Views"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/Gaurav-Khaladkar?style=for-the-badge&amp;color=22D3EE&amp;label=NETWORK+NODES&amp;labelColor=040910&amp;logo=github" alt="Followers"/>
+<img src="https://img.shields.io/badge/EXPERIENCE-2%2B_YRS_MATFLY-FF9900?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white&amp;labelColor=040910" alt="Matfly Experience"/>
+&nbsp;
+<img src="https://img.shields.io/badge/ORACLE_CERTIFIED-AGENTIC_AI_(2026--2028)-C084FC?style=for-the-badge&amp;logo=oracle&amp;logoColor=white&amp;labelColor=040910" alt="Oracle Agentic AI"/>
 &nbsp;
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10B981?style=for-the-badge&amp;logoColor=white&amp;labelColor=040910" alt="Status"/>
 
@@ -50,32 +55,34 @@
 
 <br/>
 
-### 🌟 `> SYSTEM_PROFILE.yaml`
+### 🌟 `> PROFESSIONAL_SUMMARY.yaml`
+
+> **Cloud Engineer** with a Master's in Computer Science and **2+ years at Matfly Solutions**, currently working in **AWS cloud operations (EC2, IAM, S3, VPC, CloudWatch)** with **Terraform infrastructure as code, Docker and CI/CD**, after **1 year as a Linux System Administrator**. Hands-on project experience with **Lambda, EventBridge, Kubernetes, Helm, Jenkins and GitHub Actions pipelines** with automated testing, **SonarQube quality gates and Trivy security scans**. Monitoring with **Prometheus, Grafana and CloudWatch**, a strong Linux foundation, and **Java and Python** development skills. **Oracle Certified Foundations Associate: Agentic AI**.
 
 ```yaml
 name: Gaurav Khaladkar
-primary_titles:
-  - Associate Engineer (Linux, Cloud & DevOps)
-  - Linux System Administrator (Infrastructure Health & Monitoring)
-  - Cloud & DevOps Engineer (AWS, Terraform, Kubernetes, CI/CD)
-  - Software & Backend Engineer (Java, Spring Boot, Python & REST APIs)
-  - AI & Agentic AI Specialist (Oracle Certified)
+headline: "Cloud Engineer | Cloud & DevOps | AWS | Docker | Terraform | CI/CD | Prometheus & Grafana | Java & Python"
+location: Pune, Maharashtra, India
+portfolio_web: https://gaurav-portfolio-2026.web.app
+experience:
+  - company: Matfly Solutions Private Limited (Pune, Maharashtra | Full-time | 2 yrs 4 mos)
+    roles:
+      - title: Cloud Engineer
+        period: Aug 2025 – Present
+        focus: AWS Operations (EC2, IAM, S3, VPC, CloudWatch), Terraform IaC, Docker, CI/CD, Prometheus & Grafana
+      - title: Linux System Administrator
+        period: Aug 2024 – Jul 2025
+        focus: Server Health Monitoring, L1 Triage, User/Permission Mgmt, systemd, SOPs, Runbooks, ITIL & L2/L3 SLA Escalation
+  - company: GTL Software Pvt. Ltd. (Pune, Maharashtra | Full-time)
+    roles:
+      - title: Software Developer
+        period: Jan 2024 – Jun 2024
+        focus: REST API Integration over HTTP/HTTPS, Dynamic UI & Error Handling, Agile Sprints, Technical Documentation
 education:
-  - degree: Master of Computer Science (M.C.S.)
-    university: Savitribai Phule Pune University (2024)
-  - degree: Bachelor of Computer Science (B.C.S.)
-    institution: H.V. Desai College, Pune University (2022)
-credentials:
-  - Oracle Certified: Agentic AI Foundations Associate (2026 – 2028)
-  - Accenture Nordics: Developer Job Simulation
-industry_experience:
-  - company: Mentore Solution
-    tenure: 1 Year
-    role: Linux System Administrator (Server Health Monitoring, Incident Response & SLA Escalation)
-  - company: GTL Software Pvt. Ltd., Pune, Maharashtra
-    tenure: Jan 2024 – Jun 2024
-    role: Software Developer Intern (REST APIs, Dynamic Interfaces & Agile Sprints)
-core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipelines, and high-performance software systems 🚀"
+  - "M.C.S. — Savitribai Phule Pune University (2024)"
+  - "B.C.S. — H.V. Desai College, Pune University (2022)"
+certification: "Oracle Certified Foundations Associate: Agentic AI (Oct 2026 – Oct 2028)"
+languages: [English, Marathi, Hindi]
 ```
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -83,63 +90,62 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <div align="center">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██              TECH STACK — FUTURISTIC ARSENAL                  ██ -->
+<!-- ██              TECH STACK — 8-DOMAIN CLOUDOPS ARSENAL           ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./tech_stack.svg?v=4" alt="Tech Stack" />
+<img width="100%" src="./tech_stack.svg?v=5" alt="Cloud &amp; DevOps Tech Stack Arsenal" />
 
 </div>
 
 <br/>
 
 <details open>
-<summary><b>🛠️ Comprehensive Technical Competency Matrix</b></summary>
+<summary><b>🛠️ Comprehensive Technical Competency Matrix (Resume-Aligned)</b></summary>
 <br/>
 
-| Domain | Technologies, Frameworks &amp; Protocols |
+| Skill Domain | Core Technologies, Platforms &amp; Practices |
 | :--- | :--- |
-| **Linux Administration** | `Linux Server Administration`, `User & Permission Management (chmod, chown, sudo)`, `Service Management (systemd)`, `Log Analysis (/var/log, journalctl)`, `Package Management (apt, yum, dnf)`, `Linux CLI & Bash Scripting` |
-| **Monitoring & Troubleshooting** | `Prometheus`, `Grafana`, `AWS CloudWatch (Metrics & Alarms)`, `Server Health Monitoring (CPU, Memory, Disk, Services, Connectivity)`, `First-Level Troubleshooting`, `Root-Cause Analysis (RCA)`, `SLA-Based L2/L3 Escalation` |
-| **Cloud Computing (AWS)** | `AWS (Lambda, EventBridge, EC2, EBS, IAM Least-Privilege, CloudWatch, VPC, EKS)`, `Serverless Architecture`, `Cloud Cost Optimization (FinOps)` |
-| **Infrastructure as Code & CI/CD** | `Terraform`, `Jenkins Declarative Pipelines`, `GitHub Actions Workflows`, `Apache Maven`, `SonarQube Quality Gates`, `Trivy Security Scanning` |
-| **Containers & Orchestration** | `Docker (Multi-Stage Hardened Builds)`, `Docker Compose`, `Kubernetes (K8s Manifests, HPA, Ingress, Network Policy)`, `Helm 3 Charts` |
-| **Networking & Diagnostics** | `TCP/IP`, `DNS`, `DHCP`, `Ports & Protocols`, `ping`, `traceroute`, `netstat`, `nslookup`, `HTTP / HTTPS Protocols` |
-| **Ticketing & ITIL Process** | `Incident & Service Request Handling`, `Ticket Management`, `SLA Adherence`, `ITIL Practices`, `Change Management`, `Standard Operating Procedures (SOPs)`, `Runbooks & Technical Documentation` |
-| **Programming, APIs & Tools** | `Python`, `Boto3 (AWS SDK)`, `Java 17/21`, `Spring Boot 3`, `FastAPI`, `REST APIs`, `JSON Data Contracts`, `Git & GitHub`, `MySQL`, `PostgreSQL` |
-| **Artificial Intelligence** | `Oracle Certified Agentic AI Foundations Associate`, `Agentic AI Workflows`, `Generative AI`, `AI Agents`, `Prompt Engineering` |
-| **Frontend & UI Engineering** | `React.js (React 18/19)`, `JavaScript (ES6+)`, `TypeScript`, `HTML5`, `CSS3`, `Bootstrap`, `Tailwind CSS`, `Responsive Web Design` |
+| **☁️ Cloud** | `AWS (EC2, S3, VPC, IAM, CloudWatch, Lambda, EventBridge, EKS)`, `Cloud Infrastructure`, `Serverless Architecture`, `Cloud Cost Optimization (FinOps)` |
+| **📐 Infrastructure as Code** | `Terraform`, `AWS Provider Modules`, `Helm Charts`, `Kubernetes Manifests` |
+| **🚀 CI/CD** | `Jenkins Declarative Pipelines`, `GitHub Actions`, `Maven`, `SonarQube Quality Gates`, `Trivy Vulnerability Scanning` |
+| **🐳 Containers &amp; Orchestration** | `Docker (Multi-Stage Builds)`, `Docker Compose`, `Kubernetes`, `Helm`, `Horizontal Pod Autoscaler (HPA)`, `Ingress`, `Network Policy` |
+| **📈 Monitoring &amp; Observability** | `Prometheus`, `Grafana`, `AWS CloudWatch`, `Health / Readiness / Liveness Probes`, `Log Analysis` |
+| **🐧 Linux &amp; Networking** | `Linux Administration`, `Server Health Monitoring`, `Troubleshooting`, `TCP/IP`, `DNS`, `DHCP`, `Ports & Protocols` |
+| **💻 Programming &amp; Scripting** | `Python`, `Boto3`, `Java`, `Spring Boot`, `JavaScript`, `REST APIs`, `Git` |
+| **🤝 Professional Skills &amp; AI** | `Good Communication`, `Teamwork`, `Problem Solving`, `Documentation`, `Adaptability`, `Oracle Certified Agentic AI` |
 
 </details>
 
 <br/>
 
 <details open>
-<summary><b>🐧 Professional Experience // Linux System Administrator — Mentore Solution</b></summary>
+<summary><b>☁️ Work Experience // Matfly Solutions Private Limited (2 yrs 4 mos · Full-time)</b></summary>
 <br/>
 
-- 🏢 **Company:** Mentore Solution
-- 💼 **Role:** Linux System Administrator (1 Year)
-- ⚙️ **Key Contributions:**
-  - **Server Health Monitoring:** Proactively monitored Linux server health (CPU, memory, disk space, active daemons, network connectivity) and responded to infrastructure alerts, incidents, and service requests.
-  - **Troubleshooting & SLA Escalation:** Executed first-level troubleshooting for server/daemon incidents; escalated complex issues to L2/L3 senior engineers within SLA guidelines with comprehensive diagnostic notes.
-  - **Routine Administration:** Managed user accounts, groups, and POSIX permissions; orchestrated service lifecycles (systemd start/stop/restart/reload); inspected logs and deployed package updates.
-  - **Runbooks & ITIL Change Management:** Followed standard operating procedures (SOPs), ITIL service management workflows, and change control procedures; coordinated with Network, Storage, Backup, and Application teams.
+#### 1. **Cloud Engineer** — `Aug 2025 – Present` | *Pune, Maharashtra*
+- Transitioned from Linux system administration into cloud operations, working with AWS services including **EC2, IAM, S3, VPC and CloudWatch**.
+- Worked with **Terraform** for infrastructure as code, **Docker** for containerisation and **CI/CD pipelines** for automated delivery.
+- Used **Prometheus, Grafana and AWS CloudWatch** for monitoring and alerting on cloud and server infrastructure.
+
+#### 2. **Linux System Administrator** — `Aug 2024 – Jul 2025` | *Pune, Maharashtra*
+- Monitored Linux server health, including **CPU, memory, disk space, running services and connectivity**, and responded to infrastructure alerts, incidents and service requests.
+- Performed first-level troubleshooting for server and service issues, and escalated complex cases to senior engineers with clear diagnostic details.
+- Handled routine administration: **user and permission management, service start/stop/restart, log review and package updates**.
+- Followed **SOPs, runbooks, change management and ITIL processes**, and coordinated with Network, Storage, Backup and Application teams; escalated complex issues to **L2/L3 within SLA**.
 
 </details>
 
 <br/>
 
-<details>
-<summary><b>💼 Professional Experience // Software Developer Intern — GTL Software Pvt. Ltd.</b></summary>
+<details open>
+<summary><b>💼 Work Experience // GTL Software Pvt. Ltd. (Jan 2024 – Jun 2024 · Full-time)</b></summary>
 <br/>
 
-- 🏢 **Company:** GTL Software Pvt. Ltd., Pune, Maharashtra
-- 💼 **Role:** Software Developer Intern (Jan 2024 – Jun 2024)
-- ⚙️ **Key Contributions:**
-  - Built and configured responsive frontend features from business requirements using JavaScript and modern web technologies.
-  - Integrated REST APIs over HTTP/HTTPS, consumed backend services, and rendered dynamic data with comprehensive error handling.
-  - Maintained application documentation covering components, data flows, and configuration steps.
-  - Collaborated with cross-functional teams in Agile sprints with Git pull request reviews.
+#### **Software Developer** — `Jan 2024 – Jun 2024` | *Pune, Maharashtra*
+- Integrated **REST APIs** into frontend interfaces over **HTTP/HTTPS**, consuming backend data services, rendering dynamic content and handling API errors.
+- Worked in a cross-functional **Agile team**: joined sprint cycles, discussed requirements and solutions, and coordinated with team members to deliver on schedule.
+- Troubleshot **UI and API integration issues** with the team, identifying root causes and applying fixes.
+- Documented **component functionality, data flows and configuration steps** for team reference.
 
 </details>
 
@@ -148,10 +154,10 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <div align="center">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██       FULL-STACK & AGENTIC AI — ARCHITECTURE MAP              ██ -->
+<!-- ██       CLOUDOPS, DEVSECOPS & FINOPS ARCHITECTURE BLUEPRINT     ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./cloud_architecture.svg?v=2" alt="Cloud Architecture Map" />
+<img width="100%" src="./cloud_architecture.svg?v=5" alt="CloudOps, DevSecOps CI/CD &amp; Serverless FinOps Architecture" />
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
@@ -160,7 +166,7 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/Gaurav-Khaladkar?tab=repositories">
-  <img width="100%" src="./mission_control_v3.svg?v=3" alt="Mission Control Projects" />
+  <img width="100%" src="./mission_control_v3.svg?v=5" alt="Mission Control Flagship Cloud &amp; DevOps Projects" />
 </a>
 
 <br/><br/>
@@ -170,76 +176,74 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">⚡ `> PRODUCTION_DEPLOYMENTS.telemetry()`</h2>
-<p align="center"><b>Production-grade microservices, cloud infrastructure, AI models, and full-stack platforms engineered by Gaurav Khaladkar</b></p>
+<p align="center"><b>Flagship cloud infrastructure, CI/CD automation, serverless FinOps, Linux tooling, and multi-service engineering systems</b></p>
 
 <br/>
 
-### ☁️ Domain I: Cloud Infrastructure, DevOps & FinOps Automation
+### ⭐ Flagship Resume Systems &amp; CloudOps Platforms
 
-| System / Repository | Architecture & Core Technologies | Enterprise Impact & Key Metrics | Direct Access |
+| System / Repository | Architecture &amp; Core Technologies | Engineering Impact &amp; Highlights | Direct Access |
 | :--- | :--- | :--- | :--- |
-| **[`java-devops-enterprise-cicd`](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd)** | `Java 17 LTS` `Spring Boot 3` `Kubernetes v1.30` `AWS EKS` `Terraform` `Helm 3` `Jenkins` `SonarQube` `Trivy` | 13-stage automated CI/CD pipeline, zero-trust network policies, multi-stage hardened Docker runtime, non-root execution (UID 1001). | [Explore Pipeline ↗](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd) • [Docs ↗](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd#readme) |
-| **[`aws-cost-optimization-automation`](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation)** | `Python` `AWS Lambda` `EventBridge` `CloudWatch` `Amazon EC2/EBS` `FinOps Governance` `Terraform` | Automated serverless FinOps guardrail purging stale orphan EBS snapshots; eliminates wasted cloud spend with granular IAM policies. | [View Automation ↗](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation) • [Runbook ↗](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation#readme) |
-| **[`aws-ec2-webserver-deployment`](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment)** | `AWS EC2` `Ubuntu Linux` `Nginx` `Bash Scripting` `CloudWatch` `SSH Hardening` | Automated Nginx web server deployment on AWS EC2 Ubuntu with restricted security group rules, key-based SSH authentication, and CloudWatch CPU alarms. | [Explore Project ↗](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment) • [Runbook ↗](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment#readme) |
-| **[`docker-flask-cicd-pipeline`](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline)** | `Docker` `GitHub Actions` `Python Flask` `Docker Hub` `Git Workflows` | Containerized Python Flask microservice with multi-stage Docker builds and automated GitHub Actions CI/CD pipeline to test, build, and publish images to Docker Hub. | [Inspect Pipeline ↗](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline) • [Workflow Specs ↗](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline#readme) |
-| **[`linux-admin-automation-toolkit`](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit)** | `Linux` `Bash Shell` `Cron Daemon` `Ubuntu` `CentOS` `POSIX Permissions` | Comprehensive Bash automation suite tested on Ubuntu and CentOS for enterprise user/group provisioning, permission audits, automated log cleanup, and cron-scheduled data backup routines. | [View Automation ↗](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit) • [Toolkit Runbook ↗](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit#readme) |
-| **[`linux-server-health-monitor`](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor)** | `Bash Shell Scripting` `Linux CLI` `systemd` `Cron Jobs` `Log Aggregation` `Alerting Engine` | Production Linux operations monitoring suite tracking CPU, RAM, disk thresholds, and daemon statuses with automated recovery and alerting. | [View Scripts ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor) • [Runbook ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor#readme) |
+| **[`java-devops-enterprise-cicd`](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd)** | `Java 17` `Jenkins` `GitHub Actions` `Maven` `SonarQube` `Trivy` `Docker` `Helm` `Kubernetes` `Terraform` `AWS VPC/EKS` `Prometheus` | Java 17 service delivered via Jenkins declarative pipeline (Maven tests, SonarQube gate, Trivy scan, multi-stage Docker, Helm to K8s) + GitHub Actions; Terraform AWS VPC &amp; EKS; HPA, ingress, network policy; health/readiness &amp; Prometheus metrics. | [Explore Pipeline ↗](https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd) |
+| **[`aws-cost-optimization-automation`](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation)** | `AWS Lambda` `Python` `Boto3` `Amazon EventBridge` `Terraform` `AWS IAM` `CloudWatch` `FinOps` | Serverless FinOps automation running daily to detect orphaned EBS snapshots by cross-checking volume &amp; instance state, deleting only unused ones with least-privilege IAM and CloudWatch logging. | [View Automation ↗](https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation) |
+| **[`Terravoyage-tourism-platform`](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform)** | `Java 17` `Spring Boot 3` `React 19` `Python FastAPI` `PostgreSQL` `Docker Compose` `Spring Security JWT` `Swagger` | Multi-service tourism &amp; expedition booking platform containerised &amp; orchestrated with Docker Compose; Spring Security JWT role-based access &amp; Swagger API docs. | [Explore TerraVoyage ↗](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform) |
+| **[`CloudOps-AI-Agent`](https://github.com/Gaurav-Khaladkar/CloudOps-AI-Agent)** | `Python` `FastAPI` `Google Gemini` `Google Cloud Workflows` `AWS CloudWatch` `Linux Diagnostics` `Terraform` `ChromaDB RAG` | Autonomous multi-agent CloudOps SRE platform combining AWS CloudWatch, Linux diagnostics &amp; RAG for AI-assisted incident RCA and HITL-gated remediation. | [Explore Agent ↗](https://github.com/Gaurav-Khaladkar/CloudOps-AI-Agent) |
 
 <br/>
 
-### 🤖 Domain II: Artificial Intelligence, Agentic Systems & Automated Testing
+### ☁️ Cloud Infrastructure, Containers &amp; Linux Operations Toolkit
 
-| System / Repository | Architecture & Core Technologies | Enterprise Impact & Key Metrics | Direct Access |
+| Repository | Stack &amp; Tooling | Operational Scope | Direct Access |
 | :--- | :--- | :--- | :--- |
-| **[`AI-Based-Automated-Software-Testing-Platform`](https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform)** | `Spring Boot 3` `React 18` `Python ML` `GradientBoosting` `Selenium WebDriver` `Docker Compose` | Machine learning defect prediction over cyclomatic code churn; self-healing locator engine reducing CI test breakage by 85%. | [Inspect ML Platform ↗](https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform) • [C4 Specs ↗](https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform#readme) |
-| **[`ai-interview-copilot`](https://github.com/Gaurav-Khaladkar/ai-interview-copilot)** | `Java 17/21` `JavaFX Desktop` `OpenAI Whisper` `Ollama LLMs` `In-Memory Sandbox` `SQLite` | Real-time voice mock interview copilot, automated candidate resume ATS scoring, STAR method evaluation, and isolated code compiler sandbox. | [Launch Copilot ↗](https://github.com/Gaurav-Khaladkar/ai-interview-copilot) • [Setup Guide ↗](https://github.com/Gaurav-Khaladkar/ai-interview-copilot#readme) |
-| **[`ai-chat-workbench`](https://github.com/Gaurav-Khaladkar/ai-chat-workbench)** | `Next.js App Router` `React 19` `TypeScript` `Tailwind CSS` `LLM Streaming` `Responsive UI` | Dynamic AI workbench featuring multi-model selection, prompt temperature tuning, glassmorphic themes, and responsive chat simulation. | [Open Workbench ↗](https://github.com/Gaurav-Khaladkar/ai-chat-workbench) • [Architecture ↗](https://github.com/Gaurav-Khaladkar/ai-chat-workbench#readme) |
-| **[`Chatgpt`](https://github.com/Gaurav-Khaladkar/Chatgpt)** | `Node.js` `Express` `React` `OpenAI API` `JWT Auth` `Persistent Session Store` | Full-stack conversational AI application integrating generative LLM endpoints, token streaming, and conversation memory. | [View App ↗](https://github.com/Gaurav-Khaladkar/Chatgpt) • [API Contracts ↗](https://github.com/Gaurav-Khaladkar/Chatgpt#readme) |
+| **[`aws-ec2-webserver-deployment`](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment)** | `AWS EC2` `Ubuntu Linux` `Nginx` `Bash` `CloudWatch` `SSH Hardening` | Automated Nginx deployment on EC2 Ubuntu with restricted security groups, key-based SSH, and CloudWatch CPU alarms. | [Explore Repo ↗](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment) |
+| **[`docker-flask-cicd-pipeline`](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline)** | `Docker` `GitHub Actions` `Python Flask` `Docker Hub` | Containerized Python Flask service with multi-stage Docker builds and automated GitHub Actions build/push workflow. | [Inspect Pipeline ↗](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline) |
+| **[`linux-admin-automation-toolkit`](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit)** | `Linux` `Bash` `Cron` `Ubuntu` `CentOS` `POSIX Permissions` | Modular Bash automation suite for user/group provisioning, permission audits, log cleanup, and cron-scheduled backups. | [View Toolkit ↗](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit) |
+| **[`linux-server-health-monitor`](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor)** | `Bash` `systemd` `Cron` `Log Aggregation` `Alerting` | Production Linux health monitor tracking CPU, RAM, disk thresholds, and service recovery with structured alerting. | [View Monitor ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor) |
 
 <br/>
 
-### 📱 Domain III: Mobile Apps & Hyperlocal Consumer Systems
-
-| System / Repository | Architecture & Core Technologies | Enterprise Impact & Key Metrics | Direct Access |
-| :--- | :--- | :--- | :--- |
-| **[`Startup-Idea-Evaluator-AI-Voting-App`](https://github.com/Gaurav-Khaladkar/Startup-Idea-Evaluator-AI-Voting-App)** | `React Native` `Expo SDK 51` `TypeScript` `AsyncStorage` `EAS Android Build` `Gradients` | Founder venture submission portal with algorithmic feasibility scoring (0–100), duplicate-vote prevention, and dynamic top-5 leaderboard. | [Mobile App ↗](https://github.com/Gaurav-Khaladkar/Startup-Idea-Evaluator-AI-Voting-App) • [Build Guide ↗](https://github.com/Gaurav-Khaladkar/Startup-Idea-Evaluator-AI-Voting-App#readme) |
-| **[`UrbanThali-Foods`](https://github.com/Gaurav-Khaladkar/UrbanThali-Foods)** | `TypeScript Turborepo` `Monorepo` `Microservices` `Next.js` `React Native` `Docker` | Enterprise cloud kitchen and food dispatch platform architected as a modular monorepo sharing UI packages, API schemas, and types. | [Browse Monorepo ↗](https://github.com/Gaurav-Khaladkar/UrbanThali-Foods) • [Architecture ↗](https://github.com/Gaurav-Khaladkar/UrbanThali-Foods#readme) |
-| **[`Zomatoclone_AI`](https://github.com/Gaurav-Khaladkar/Zomatoclone_AI)** | `React 18` `Spring Boot 3` `Android Native Java` `MySQL 8` `Microservices` `REST APIs` | Hyperlocal food delivery ecosystem (Zestora) with multi-criteria filtering, live driver status tracking, and merchant kitchen console. | [Explore Zestora ↗](https://github.com/Gaurav-Khaladkar/Zomatoclone_AI) • [API Specs ↗](https://github.com/Gaurav-Khaladkar/Zomatoclone_AI#readme) |
-
+<details>
+<summary><b>📦 Additional Full-Stack, AI &amp; Mobile Engineering Repositories (9 Projects)</b></summary>
 <br/>
 
-### 🎓 Domain IV: Enterprise Multi-Service, Academic LMS & E-Commerce Platforms
-
-| System / Repository | Architecture & Core Technologies | Enterprise Impact & Key Metrics | Direct Access |
+| Repository | Stack | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **[`Terravoyage-tourism-platform`](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform)** | `Java 17` `Spring Boot 3.2` `React 19` `FastAPI (Python)` `PostgreSQL` `Docker Compose` `JWT Security` | Multi-service enterprise booking platform with Spring Boot core API, FastAPI AI trip copilot, JWT RBAC, dynamic reservations & Swagger API specs. | [Explore TerraVoyage ↗](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform) • [Architecture ↗](https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform#readme) |
-| **[`MicroCampus`](https://github.com/Gaurav-Khaladkar/MicroCampus)** | `TypeScript 5.9` `Node.js 20` `Express 4.22` `MongoDB Mongoose` `JWT RBAC` `Postman API Suite` | Academic campus LMS engine managing role-based access (Admin, Faculty, Student), syllabus courses, Multer lecture note uploads, and quizzes. | [API Gateway ↗](https://github.com/Gaurav-Khaladkar/MicroCampus) • [Postman Suite ↗](https://github.com/Gaurav-Khaladkar/MicroCampus#readme) |
-| **[`Bookshop`](https://github.com/Gaurav-Khaladkar/Bookshop)** | `React 18` `Express 5` `MySQL 8` `Bcrypt` `JWT Security` `Multer File Storage` | Full-stack marketplace (BookHub) with dynamic catalog search, multipart cover image uploads, cart validation, and relational transaction safety. | [Visit Bookstore ↗](https://github.com/Gaurav-Khaladkar/Bookshop) • [Database Specs ↗](https://github.com/Gaurav-Khaladkar/Bookshop#readme) |
+| `AI-Based-Automated-Software-Testing-Platform` | `Spring Boot 3` `React 18` `Python ML` `Selenium` `Docker Compose` | ML defect prediction &amp; self-healing test locator engine | [Repo ↗](https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform) |
+| `ai-interview-copilot` | `Java 17/21` `JavaFX` `Whisper` `Ollama` `SQLite` | Voice mock interview copilot &amp; ATS scorer | [Repo ↗](https://github.com/Gaurav-Khaladkar/ai-interview-copilot) |
+| `ai-chat-workbench` | `Next.js` `React 19` `TypeScript` `Tailwind CSS` | Multi-model LLM streaming workbench | [Repo ↗](https://github.com/Gaurav-Khaladkar/ai-chat-workbench) |
+| `MicroCampus` | `TypeScript` `Node.js` `Express` `MongoDB` `JWT RBAC` | Academic campus LMS engine with role-based access | [Repo ↗](https://github.com/Gaurav-Khaladkar/MicroCampus) |
+| `Bookshop` | `React 18` `Express 5` `MySQL 8` `JWT` | Full-stack BookHub e-commerce application | [Repo ↗](https://github.com/Gaurav-Khaladkar/Bookshop) |
+| `UrbanThali-Foods` | `TypeScript` `Turborepo` `Next.js` `React Native` `Docker` | Modular food dispatch monorepo platform | [Repo ↗](https://github.com/Gaurav-Khaladkar/UrbanThali-Foods) |
+| `Zomatoclone_AI` | `React 18` `Spring Boot 3` `Android Java` `MySQL 8` | Hyperlocal delivery platform with live tracking | [Repo ↗](https://github.com/Gaurav-Khaladkar/Zomatoclone_AI) |
+| `Startup-Idea-Evaluator-AI-Voting-App` | `React Native` `Expo` `TypeScript` | Venture feasibility scoring &amp; voting app | [Repo ↗](https://github.com/Gaurav-Khaladkar/Startup-Idea-Evaluator-AI-Voting-App) |
+| `Chatgpt` | `Node.js` `Express` `React` `OpenAI API` `JWT` | Conversational LLM web client with session persistence | [Repo ↗](https://github.com/Gaurav-Khaladkar/Chatgpt) |
+
+</details>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██              CERTIFICATIONS — VERIFIED CLEARANCES             ██ -->
+<!-- ██              CERTIFICATIONS & CLOUDOPS CLEARANCES             ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <br/>
 <div align="center">
-  <img src="./cert_header.svg" width="600" alt="Certifications &amp; Achievements" />
+  <img src="./cert_header.svg?v=5" width="640" alt="Certifications &amp; CloudOps Clearances" />
 </div>
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/oracle_agentic_ai.svg?v=2" alt="Oracle Agentic AI Foundations"/></a>&nbsp;
-  <a href="https://www.theforage.com/" target="_blank"><img width="32%" src="./certs/accenture_nordics.svg?v=2" alt="Accenture Nordics Simulation"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=2" alt="Spring Boot &amp; REST APIs"/></a>
+  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img width="32%" src="./certs/oracle_agentic_ai.svg?v=5" alt="Oracle Certified Foundations Associate: Agentic AI"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation" target="_blank"><img width="32%" src="./certs/aws_cloud_ops.svg?v=5" alt="AWS Cloud &amp; FinOps Operations"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/terraform_iac.svg?v=5" alt="Terraform Infrastructure as Code"/></a>
   <br/><br/>
-  <a href="https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit" target="_blank"><img width="32%" src="./certs/linux_administration.svg?v=2" alt="Linux Systems Administration"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline" target="_blank"><img width="32%" src="./certs/docker_containers.svg?v=2" alt="Docker Containerization"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment" target="_blank"><img width="32%" src="./certs/nginx_security.svg?v=2" alt="Nginx Web Server &amp; Security"/></a>
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/kubernetes_helm.svg?v=5" alt="Kubernetes &amp; Helm 3"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/cicd_devsecops.svg?v=5" alt="Jenkins &amp; GitHub Actions CI/CD"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/linux-server-health-monitor" target="_blank"><img width="32%" src="./certs/prometheus_grafana.svg?v=5" alt="Prometheus, Grafana &amp; CloudWatch"/></a>
   <br/><br/>
-  <a href="https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform" target="_blank"><img width="32%" src="./certs/jwt_security.svg?v=2" alt="JWT Auth &amp; Security"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/ai-chat-workbench" target="_blank"><img width="32%" src="./certs/react_frontend.svg?v=2" alt="Advanced React.js"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform" target="_blank"><img width="32%" src="./certs/sql_database.svg?v=2" alt="Relational SQL &amp; Optimization"/></a>
+  <a href="https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit" target="_blank"><img width="32%" src="./certs/linux_administration.svg?v=5" alt="Linux Administration &amp; ITIL"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline" target="_blank"><img width="32%" src="./certs/docker_containers.svg?v=5" alt="Docker Containerization"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform" target="_blank"><img width="32%" src="./certs/spring_boot_rest.svg?v=5" alt="Spring Boot &amp; REST APIs"/></a>
 </div>
 
 <br/>
@@ -247,10 +251,19 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- ██                EDUCATION & WORK — TIMELINE PROTOCOL           ██ -->
+<!-- ██                CAREER, CERTIFICATION & EDUCATION              ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./education_timeline.svg?v=2" alt="Education Timeline" />
+<img width="100%" src="./education_timeline.svg?v=5" alt="Career, Certification &amp; Academic Trajectory" />
+
+<br/><br/>
+
+| Credential / Education / Languages | Institution / Issuer | Period / Details |
+| :--- | :--- | :--- |
+| **M.C.S.** (Master of Computer Science) | Savitribai Phule Pune University | **2024** |
+| **B.C.S.** (Bachelor of Computer Science) | H.V. Desai College, Pune University | **2022** |
+| **Oracle Certified Foundations Associate: Agentic AI** | Oracle University | **Oct 2026 – Oct 2028** |
+| **Languages** | Spoken &amp; Written Proficiency | **English, Marathi, Hindi** |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
@@ -260,15 +273,15 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 
 <br/>
 <div align="center">
-  <img src="./profiles/header.svg" width="600" alt="Coding Profile Header" />
+  <img src="./profiles/header.svg?v=5" width="600" alt="Professional Profiles &amp; Network Nodes" />
 </div>
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/gaurav-khaladkar/"><img src="./profiles/linkedin.svg" width="24%" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar"><img src="./profiles/github.svg" width="24%" alt="GitHub"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img src="./profiles/oracleedu.svg" width="24%" alt="Oracle Edu"/></a>&nbsp;
-  <a href="https://www.theforage.com/" target="_blank"><img src="./profiles/forage.svg" width="24%" alt="Forage Accenture"/></a>
+  <a href="https://gaurav-portfolio-2026.web.app" target="_blank"><img src="./profiles/portfolio.svg?v=5" width="24%" alt="Interactive Web Portfolio"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/gaurav-khaladkar/" target="_blank"><img src="./profiles/linkedin.svg?v=5" width="24%" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://github.com/Gaurav-Khaladkar"><img src="./profiles/github.svg?v=5" width="24%" alt="GitHub"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/gaurav-khaladkar/details/certifications/" target="_blank"><img src="./profiles/oracleedu.svg?v=5" width="24%" alt="Oracle Certified Agentic AI"/></a>
 </div>
 
 <br/>
@@ -283,19 +296,15 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <h2 align="center">📊 `> SYSTEM_TELEMETRY.render()`</h2>
 <br/>
 
-<!-- GitHub Stats & Streak Stats Side by Side -->
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Gaurav-Khaladkar&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;bg_color=040910&amp;title_color=38BDF8&amp;icon_color=22D3EE&amp;text_color=c9d1d9&amp;ring_color=38BDF8&amp;count_private=true&amp;include_all_commits=true" alt="GitHub Stats"/>
-&nbsp;
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gaurav-Khaladkar&amp;theme=radical&amp;hide_border=true&amp;background=040910&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=38BDF8&amp;sideLabels=22D3EE&amp;dates=c9d1d9&amp;currStreakNum=ffffff&amp;sideNums=22D3EE" alt="Streak Stats"/>
+<img width="100%" src="./github_telemetry.svg?v=5" alt="GitHub Engineering Telemetry Snapshot" />
 
 <br/><br/>
 
-<!-- Top Languages -->
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gaurav-Khaladkar&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=040910&amp;title_color=38BDF8&amp;text_color=c9d1d9" alt="Top Languages"/>
-</div>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaurav-Khaladkar&amp;theme=tokyonight" alt="GitHub Profile Summary"/>
+&nbsp;
+<img width="49%" src="https://streak-stats.demolab.com/?user=Gaurav-Khaladkar&amp;theme=radical&amp;hide_border=true&amp;background=040914&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=38BDF8&amp;sideLabels=22D3EE&amp;dates=cbd5e1&amp;currStreakNum=ffffff&amp;sideNums=22D3EE" alt="GitHub Streak Stats"/>
 
-<br/>
+<br/><br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
@@ -306,12 +315,12 @@ core_philosophy: "Building resilient cloud infrastructure, automated CI/CD pipel
 <h2 align="center">⚙️ `> METRICS_DASHBOARD.render()`</h2>
 <br/>
 
-<img width="100%" src="./cyber_footer.svg?v=2" alt="Cyber Metrics Footer" />
+<img width="100%" src="./cyber_footer.svg?v=5" alt="CloudOps Terminal &amp; Metrics Dashboard" />
 
 <br/><br/>
 
 <div align="center">
-  <sub>⚡ Engineered with passion &amp; precision for <b>Gaurav Khaladkar</b> • Innovating with AI &amp; Resilient Code 🚀</sub>
+  <sub>⚡ Engineered with precision by <b>Gaurav Khaladkar</b> • Cloud Engineer | AWS • Terraform • Kubernetes • CI/CD • Observability 🚀</sub>
 </div>
 
 </div>

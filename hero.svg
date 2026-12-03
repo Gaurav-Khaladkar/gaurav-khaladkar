@@ -1,61 +1,65 @@
-﻿<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Gaurav Khaladkar — Software Developer &amp; Agentic AI Engineer">
+﻿<svg viewBox="0 0 1200 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gaurav Khaladkar — Cloud Engineer, AWS, DevOps, Terraform &amp; Kubernetes">
   <defs>
-    <!-- Background Gradient -->
+    <!-- Deep Space CloudOps Gradient -->
     <linearGradient id="gh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030712"/>
-      <stop offset="45%" stop-color="#061830"/>
-      <stop offset="80%" stop-color="#041022"/>
-      <stop offset="100%" stop-color="#02050a"/>
+      <stop offset="0%" stop-color="#020612"/>
+      <stop offset="45%" stop-color="#06172e"/>
+      <stop offset="80%" stop-color="#040f21"/>
+      <stop offset="100%" stop-color="#01040a"/>
     </linearGradient>
 
-    <!-- Aurora Gradients -->
+    <!-- Aurora Orbs -->
     <radialGradient id="gh-auroraCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gh-auroraPurple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="gh-auroraTeal" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <radialGradient id="gh-auroraAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FF9900" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Name Shimmer Gradient -->
+    <!-- Shimmer Name Gradient -->
     <linearGradient id="gh-nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E0F2FE"/>
-      <stop offset="25%" stop-color="#38BDF8"/>
+      <stop offset="28%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="75%" stop-color="#22D3EE"/>
+      <stop offset="72%" stop-color="#22D3EE"/>
       <stop offset="100%" stop-color="#5EEAD4"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0; 0.5 0; -0.5 0" dur="5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0; 0.4 0; -0.4 0" dur="5.5s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <!-- Moving Scanline Gradient -->
+    <!-- Scanline & Dividers -->
     <linearGradient id="gh-scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
       <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Border Glow Line -->
     <linearGradient id="gh-borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#5EEAD4" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.2"/>
+      <stop offset="45%" stop-color="#5EEAD4" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#A855F7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF9900" stop-opacity="0.25"/>
     </linearGradient>
 
-    <!-- Glow Filters -->
-    <filter id="gh-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <!-- Grid & Hex Pattern -->
+    <pattern id="gh-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <!-- Filters -->
+    <filter id="gh-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <filter id="gh-glow-strong" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="blur"/>
@@ -63,249 +67,280 @@
       </feMerge>
     </filter>
     <filter id="gh-softblur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="25"/>
+      <feGaussianBlur stdDeviation="32"/>
     </filter>
 
     <clipPath id="gh-frame">
-      <rect x="0" y="0" width="1200" height="400" rx="28" ry="28"/>
+      <rect x="0" y="0" width="1200" height="430" rx="24" ry="24"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#gh-frame)">
-    <!-- Base Background -->
-    <rect x="0" y="0" width="1200" height="400" fill="url(#gh-bg)"/>
+    <!-- Base Canvas -->
+    <rect x="0" y="0" width="1200" height="430" fill="url(#gh-bg)"/>
+    <rect x="0" y="0" width="1200" height="430" fill="url(#gh-grid)"/>
 
-    <!-- Ambient Floating Aurora Orbs -->
-    <circle cx="220" cy="90" r="240" fill="url(#gh-auroraCyan)" filter="url(#gh-softblur)">
-      <animate attributeName="cx" values="180;340;180" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="90;160;90" dur="18s" repeatCount="indefinite"/>
+    <!-- Floating Ambient Auroras -->
+    <circle cx="210" cy="100" r="250" fill="url(#gh-auroraCyan)" filter="url(#gh-softblur)">
+      <animate attributeName="cx" values="170;330;170" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;160;90" dur="19s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="980" cy="250" r="260" fill="url(#gh-auroraPurple)" filter="url(#gh-softblur)">
-      <animate attributeName="cx" values="980;840;980" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="250;170;250" dur="13s" repeatCount="indefinite"/>
+    <circle cx="960" cy="240" r="270" fill="url(#gh-auroraPurple)" filter="url(#gh-softblur)">
+      <animate attributeName="cx" values="980;860;980" dur="17s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="260;180;260" dur="14s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="620" cy="350" r="200" fill="url(#gh-auroraTeal)" filter="url(#gh-softblur)">
-      <animate attributeName="cx" values="620;720;620" dur="20s" repeatCount="indefinite"/>
+    <circle cx="1080" cy="100" r="190" fill="url(#gh-auroraAmber)" filter="url(#gh-softblur)">
+      <animate attributeName="cy" values="90;150;90" dur="12s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Circuit grid lines & tech mesh -->
-    <g fill="none" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.2">
-      <path d="M 0,95 L 1200,95"/>
-      <path d="M 0,285 L 1200,285"/>
-      <path d="M 470,0 L 470,400"/>
-      <path d="M 760,0 L 810,120 L 810,400"/>
-      <path d="M 970,0 L 930,130 L 930,400"/>
+    <!-- Subtle Circuit Traces -->
+    <g fill="none" stroke="#22D3EE" stroke-opacity="0.11" stroke-width="1.2">
+      <path d="M 0,72 L 690,72 L 720,102 L 1200,102"/>
+      <path d="M 0,398 L 1200,398"/>
+      <path d="M 702,0 L 702,430"/>
     </g>
 
-    <!-- Futuristic Hex Grid Overlay in background corner -->
-    <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1" fill="none" transform="translate(1000, 20)">
-      <polygon points="30,0 60,17.3 60,52 30,69.3 0,52 0,17.3"/>
-      <polygon points="90,0 120,17.3 120,52 90,69.3 60,52 60,17.3"/>
-      <polygon points="60,52 90,69.3 90,104 60,121.3 30,104 30,69.3"/>
-    </g>
+    <!-- Outer Neon Border -->
+    <rect x="1.5" y="1.5" width="1197" height="427" rx="23" fill="none" stroke="url(#gh-borderGlow)" stroke-width="1.6"/>
 
-    <!-- Moving scanline -->
-    <rect x="0" y="-10" width="1200" height="4" fill="url(#gh-scanGrad)">
-      <animate attributeName="y" values="-10;410" dur="4.8s" repeatCount="indefinite"/>
+    <!-- Moving Scanline -->
+    <rect x="0" y="-10" width="1200" height="3.5" fill="url(#gh-scanGrad)">
+      <animate attributeName="y" values="-10;440" dur="5.2s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Animated Equalizer Waves (Top Right) -->
-    <g transform="translate(1010, 36)" fill="#38BDF8" opacity="0.85">
-      <rect x="0" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="4;18;8;14;4" dur="1.2s" repeatCount="indefinite"/></rect>
-      <rect x="6" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="14;6;18;10;14" dur="1s" repeatCount="indefinite"/></rect>
-      <rect x="12" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="8;16;4;18;8" dur="1.4s" repeatCount="indefinite"/></rect>
-      <rect x="18" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="16;8;14;6;16" dur="0.9s" repeatCount="indefinite"/></rect>
-      <rect x="24" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="6;18;10;14;6" dur="1.3s" repeatCount="indefinite"/></rect>
+    <!-- Top Right Telemetry Bar -->
+    <g transform="translate(740, 26)">
+      <text x="278" y="16" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="1">CLOUDOPS.TELEMETRY // ACTIVE</text>
+      <g transform="translate(294, 4)" fill="#38BDF8" opacity="0.9">
+        <rect x="0" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="4;16;8;14;4" dur="1.1s" repeatCount="indefinite"/></rect>
+        <rect x="6" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="14;5;16;9;14" dur="0.95s" repeatCount="indefinite"/></rect>
+        <rect x="12" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="7;15;4;16;7" dur="1.3s" repeatCount="indefinite"/></rect>
+        <rect x="18" y="0" width="3" height="14" rx="1.5"><animate attributeName="height" values="15;7;13;5;15" dur="0.85s" repeatCount="indefinite"/></rect>
+      </g>
+      <circle cx="408" cy="11" r="5" fill="#10B981" filter="url(#gh-glow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
     </g>
 
-    <!-- System Telemetry Status & Watermark -->
-    <text x="1000" y="44" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" fill="#7DD3FC" opacity="0.85">SYSTEM.TELEMETRY // LIVE STREAM</text>
-    <circle cx="1165" cy="40" r="5" fill="#10B981" filter="url(#gh-glow)">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Greeting -->
-    <g transform="translate(50, 48)">
-      <rect width="145" height="24" rx="4" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="10" y="16.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.5">INITIALIZE // HI, I'M</text>
+    <!-- Top Left Initialize Pill -->
+    <g transform="translate(50, 34)">
+      <rect width="260" height="26" rx="6" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="14" cy="13" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="17.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">CLOUDOPS // PUNE, INDIA</text>
     </g>
 
-    <!-- Name Heading -->
+    <!-- Main Hero Name -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="5s" repeatCount="indefinite"/>
-      <text x="48" y="116" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="0.8" fill="url(#gh-nameGrad)" filter="url(#gh-glow-strong)">GAURAV KHALADKAR</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2.5; 0 0" dur="5s" repeatCount="indefinite"/>
+      <text x="48" y="122" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="1" fill="url(#gh-nameGrad)" filter="url(#gh-glow-strong)">GAURAV KHALADKAR</text>
     </g>
 
-    <!-- Dynamic Animated Typing Roles Cycle -->
-    <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="24" font-weight="700" fill="#E0F2FE">
-      <text x="50" y="162" opacity="0">
-        Associate Engineer | Cloud &amp; DevOps<tspan fill="#38BDF8">&#x258C;</tspan>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.2201;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    <!-- Rotating Typing Role Cycle (5 exact resume statements) -->
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="20.5" font-weight="700" fill="#E0F2FE">
+      <text x="50" y="164" opacity="0">
+        Cloud Engineer @ Matfly Solutions | Cloud &amp; DevOps<tspan fill="#38BDF8">&#x258C;</tspan>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.195;1" dur="15s" begin="0s" repeatCount="indefinite"/>
       </text>
-      <text x="50" y="162" opacity="0">
-        Linux System Administrator<tspan fill="#38BDF8">&#x258C;</tspan>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.2201;1" dur="12s" begin="2.7s" repeatCount="indefinite"/>
+      <text x="50" y="164" opacity="0">
+        AWS Operations (EC2, S3, VPC, IAM, EKS, Lambda)<tspan fill="#FF9900">&#x258C;</tspan>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.195;1" dur="15s" begin="3s" repeatCount="indefinite"/>
       </text>
-      <text x="50" y="162" opacity="0">
-        AWS, Terraform &amp; CI/CD Pipelines<tspan fill="#38BDF8">&#x258C;</tspan>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.2201;1" dur="12s" begin="5.4s" repeatCount="indefinite"/>
+      <text x="50" y="164" opacity="0">
+        Terraform IaC • Docker • Kubernetes • Helm Charts<tspan fill="#5EEAD4">&#x258C;</tspan>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.195;1" dur="15s" begin="6s" repeatCount="indefinite"/>
       </text>
-      <text x="50" y="162" opacity="0">
-        Docker, Kubernetes &amp; Helm<tspan fill="#38BDF8">&#x258C;</tspan>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.2201;1" dur="12s" begin="8.1s" repeatCount="indefinite"/>
+      <text x="50" y="164" opacity="0">
+        Jenkins &amp; GitHub Actions • SonarQube • Trivy CI/CD<tspan fill="#A855F7">&#x258C;</tspan>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.195;1" dur="15s" begin="9s" repeatCount="indefinite"/>
       </text>
-      <text x="50" y="162" opacity="0">
-        Prometheus &amp; Grafana Monitoring<tspan fill="#38BDF8">&#x258C;</tspan>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.2201;1" dur="12s" begin="10.8s" repeatCount="indefinite"/>
+      <text x="50" y="164" opacity="0">
+        Prometheus, Grafana &amp; CloudWatch • Java &amp; Python<tspan fill="#F43F5E">&#x258C;</tspan>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.195;1" dur="15s" begin="12s" repeatCount="indefinite"/>
       </text>
     </g>
 
     <!-- Glowing Accent Divider -->
-    <line x1="50" y1="188" x2="690" y2="188" stroke="url(#gh-borderGlow)" stroke-width="2" opacity="0.8">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/>
+    <line x1="50" y1="186" x2="672" y2="186" stroke="url(#gh-borderGlow)" stroke-width="2" opacity="0.85">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.5s" repeatCount="indefinite"/>
     </line>
 
-    <!-- Degree Badge (MCS 2024) -->
-    <rect x="50" y="205" width="135" height="32" rx="16" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.7"/>
-    <circle cx="68" cy="221" r="4.5" fill="#38BDF8">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+    <!-- Credential & Experience Pill Badges -->
+    <g transform="translate(50, 204)">
+      <rect x="0" y="0" width="208" height="32" rx="16" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.7"/>
+      <circle cx="17" cy="16" r="4.5" fill="#10B981"><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="30" y="20.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#A7F3D0">MATFLY • 2+ YRS EXP</text>
+
+      <rect x="220" y="0" width="166" height="32" rx="16" fill="#38BDF8" fill-opacity="0.13" stroke="#38BDF8" stroke-opacity="0.7"/>
+      <circle cx="237" cy="16" r="4.5" fill="#38BDF8"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.3s" repeatCount="indefinite"/></circle>
+      <text x="250" y="20.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#BAE6FD">M.C.S. 2024 • SPPU</text>
+
+      <rect x="398" y="0" width="242" height="32" rx="16" fill="#C084FC" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.7"/>
+      <circle cx="415" cy="16" r="4.5" fill="#C084FC"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/></circle>
+      <text x="428" y="20.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" fill="#E9D5FF">ORACLE AGENTIC AI (26-28)</text>
+    </g>
+
+    <!-- Crisp Vector Contact Block (Bottom Left) -->
+    <g transform="translate(50, 268)" font-family="'JetBrains Mono',Consolas,monospace" font-size="13.5" font-weight="700">
+      <!-- Phone Icon + Number -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="24" height="24" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <path d="M8,6.5 L10,6.5 L11,9.5 L9.5,10.5 C10.3,12.1 11.4,13.2 13,14 L14,12.5 L17,13.5 L17,15.5 C17,16.3 16.3,17 15.5,17 C10.8,16.7 7.3,13.2 7,8.5 C7,7.4 7.4,6.5 8,6.5 Z" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+        <text x="34" y="17" fill="#BAE6FD">+91 9527298977</text>
+      </g>
+
+      <!-- Email Icon + Address -->
+      <g transform="translate(0, 36)">
+        <rect x="0" y="0" width="24" height="24" rx="6" fill="#5EEAD4" fill-opacity="0.14" stroke="#5EEAD4" stroke-opacity="0.45"/>
+        <rect x="5" y="7" width="14" height="10" rx="1.5" fill="none" stroke="#5EEAD4" stroke-width="1.4"/>
+        <path d="M5.5,7.5 L12,12.5 L18.5,7.5" fill="none" stroke="#5EEAD4" stroke-width="1.4"/>
+        <text x="34" y="17" fill="#5EEAD4">gauravkhaldkar2001@gmail.com</text>
+      </g>
+
+      <!-- Location Icon + Pune -->
+      <g transform="translate(0, 72)">
+        <rect x="0" y="0" width="24" height="24" rx="6" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45"/>
+        <path d="M12,5.5 C9.5,5.5 7.5,7.5 7.5,10 C7.5,13.5 12,18.5 12,18.5 C12,18.5 16.5,13.5 16.5,10 C16.5,7.5 14.5,5.5 12,5.5 Z" fill="none" stroke="#C084FC" stroke-width="1.4"/>
+        <circle cx="12" cy="10" r="1.8" fill="#C084FC"/>
+        <text x="34" y="17" fill="#E2E8F0">Pune, Maharashtra, India</text>
+      </g>
+    </g>
+
+    <!-- Live Production Telemetry Panel (Bottom Middle-Left) -->
+    <g transform="translate(362, 260)">
+      <rect width="312" height="118" rx="12" fill="#030b18" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2"/>
+      <rect x="14" y="12" width="7" height="7" rx="3.5" fill="#10B981">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="28" y="20" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#38BDF8">LIVE PRODUCTION TELEMETRY</text>
+      <line x1="14" y1="29" x2="298" y2="29" stroke="#38BDF8" stroke-opacity="0.22"/>
+      <text x="14" y="49" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#CBD5E1">ROLE:  <tspan fill="#5EEAD4" font-weight="700">CLOUD ENGINEER (MATFLY)</tspan></text>
+      <text x="14" y="69" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#CBD5E1">INFRA: <tspan fill="#FF9900" font-weight="700">AWS • TERRAFORM • EKS</tspan></text>
+      <text x="14" y="89" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#CBD5E1">GATES: <tspan fill="#38BDF8" font-weight="700">JENKINS • SONAR • TRIVY</tspan></text>
+      <text x="14" y="108" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#CBD5E1">OPS:   <tspan fill="#C084FC" font-weight="700">PROMETHEUS • FINOPS</tspan></text>
+    </g>
+
+    <!-- ═════════════════ RIGHT SIDE: CLOUDOPS ORBITAL TOPOLOGY HUB ═════════════════ -->
+    <!-- Connection Bus Lines -->
+    <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4">
+      <path d="M 945,228 L 805,120"/>
+      <path d="M 945,228 L 1085,120"/>
+      <path d="M 945,228 L 770,228"/>
+      <path d="M 945,228 L 1120,228"/>
+      <path d="M 945,228 L 805,338"/>
+      <path d="M 945,228 L 1085,338"/>
+      <path d="M 805,120 L 1085,120 L 1120,228 L 1085,338 L 805,338 L 770,228 Z"/>
+    </g>
+
+    <!-- Moving Pulse Packets along Topology -->
+    <circle r="3.5" fill="#38BDF8" filter="url(#gh-glow)">
+      <animateMotion dur="3s" repeatCount="indefinite" path="M 805,120 L 945,228 L 1085,120"/>
     </circle>
-    <text x="82" y="226" font-family="'JetBrains Mono',Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#BAE6FD">M.C.S. 2024</text>
-
-    <!-- Oracle Agentic AI Associate Badge -->
-    <rect x="195" y="205" width="175" height="32" rx="16" fill="#C084FC" fill-opacity="0.12" stroke="#C084FC" stroke-opacity="0.7"/>
-    <circle cx="213" cy="221" r="4.5" fill="#C084FC">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/>
+    <circle r="3.5" fill="#5EEAD4" filter="url(#gh-glow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M 770,228 L 945,228 L 1120,228"/>
     </circle>
-    <text x="227" y="226" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#E9D5FF">ORACLE AGENTIC AI</text>
+    <circle r="3.5" fill="#C084FC" filter="url(#gh-glow)">
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M 805,338 L 945,228 L 1085,338"/>
+    </circle>
 
-    <!-- Tagline (High Contrast) -->
-    <text x="388" y="226" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#7DD3FC">
-      // Linux &#x2022; Cloud &amp; DevOps &#x2022; AWS &#x2022; K8s &#x2022; Prometheus
-    </text>
-
-    <!-- Live Contact Information (Glowing & Accessible) -->
-    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700">
-      <g transform="translate(50, 275)">
-        <text fill="#38BDF8" filter="url(#gh-glow)">📞 +91 9527298977</text>
-      </g>
-      <g transform="translate(50, 312)">
-        <text fill="#5EEAD4" filter="url(#gh-glow)">✉ gauravkhaldkar2001@gmail.com</text>
-      </g>
-      <g transform="translate(50, 350)">
-        <text fill="#BAE6FD" filter="url(#gh-glow)">📍 Pune, Maharashtra, India</text>
-      </g>
-    </g>
-
-    <!-- Status telemetry box (Bottom Left) -->
-    <g transform="translate(380, 265)">
-      <rect width="300" height="95" rx="10" fill="#030b18" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.2"/>
-      <text x="16" y="24" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#38BDF8">SYSTEM METRICS // LIVE</text>
-      <line x1="16" y1="32" x2="284" y2="32" stroke="#38BDF8" stroke-opacity="0.2"/>
-      <text x="16" y="52" font-family="'JetBrains Mono',monospace" font-size="12" fill="#E0F2FE">LATENCY: <tspan fill="#10B981" font-weight="bold">&lt; 12ms</tspan></text>
-      <text x="16" y="72" font-family="'JetBrains Mono',monospace" font-size="12" fill="#E0F2FE">CORE INTEGRITY: <tspan fill="#38BDF8" font-weight="bold">100% [████████]</tspan></text>
-      <text x="16" y="88" font-family="'JetBrains Mono',monospace" font-size="11" fill="#7C93A8">ORCHESTRATING AGENTS // READY</text>
-    </g>
-
-    <!-- ═════════════════ TECH TOOLCHAIN ORBITAL MESH (RIGHT SIDE) ═════════════════ -->
-    <g fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="3 6" opacity="0.35">
-      <path d="M 800,190 L 900,95 L 1060,95"/>
-      <path d="M 800,190 L 920,280 L 1090,280"/>
-      <path d="M 900,95 L 980,190 L 1110,140"/>
-      <path d="M 920,280 L 980,190 L 1060,95"/>
-      <path d="M 800,190 L 760,280 L 920,280"/>
-      <path d="M 800,190 L 760,105 L 900,95"/>
-    </g>
-
-    <!-- Central Node: REACT.JS (Atomic Orbit with Spin) -->
-    <g transform="translate(980, 190)">
+    <!-- Central Core: KUBERNETES & CLOUDOPS HUB -->
+    <g transform="translate(945, 228)">
+      <circle cx="0" cy="0" r="56" fill="#030b18" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
       <g filter="url(#gh-glow-strong)">
-        <circle cx="0" cy="0" r="8" fill="#61DAFB"/>
-        <g stroke="#61DAFB" stroke-width="2.2" fill="none">
-          <ellipse cx="0" cy="0" rx="34" ry="12">
-            <animateTransform attributeName="transform" type="rotate" values="0; 360" dur="8s" repeatCount="indefinite"/>
+        <!-- Spinning Orbital Rings -->
+        <g stroke="#38BDF8" stroke-width="2" fill="none" opacity="0.85">
+          <ellipse cx="0" cy="0" rx="46" ry="16">
+            <animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"/>
           </ellipse>
-          <ellipse cx="0" cy="0" rx="34" ry="12">
-            <animateTransform attributeName="transform" type="rotate" values="60; 420" dur="8s" repeatCount="indefinite"/>
+          <ellipse cx="0" cy="0" rx="46" ry="16">
+            <animateTransform attributeName="transform" type="rotate" values="60;420" dur="9s" repeatCount="indefinite"/>
           </ellipse>
-          <ellipse cx="0" cy="0" rx="34" ry="12">
-            <animateTransform attributeName="transform" type="rotate" values="120; 480" dur="8s" repeatCount="indefinite"/>
+          <ellipse cx="0" cy="0" rx="46" ry="16">
+            <animateTransform attributeName="transform" type="rotate" values="120;480" dur="9s" repeatCount="indefinite"/>
           </ellipse>
         </g>
+        <!-- Kubernetes Helm Wheel Center -->
+        <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#061930" stroke="#5EEAD4" stroke-width="2"/>
+        <circle cx="0" cy="0" r="5" fill="#5EEAD4"/>
       </g>
-      <text y="50" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700" fill="#61DAFB" text-anchor="middle">REACT.JS</text>
+      <text y="74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="800" fill="#38BDF8" text-anchor="middle" letter-spacing="0.8">K8S / EKS CORE</text>
     </g>
 
-    <!-- AGENTIC AI (Neural Core) -->
-    <g transform="translate(900, 95)">
+    <!-- Node 1: TERRAFORM IAC (Top Left) -->
+    <g transform="translate(805, 120)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="translate" values="0 -5; 0 5; 0 -5" dur="3.5s" repeatCount="indefinite"/>
-        <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" fill="none" stroke="#C084FC" stroke-width="2.5"/>
-        <circle cx="0" cy="0" r="6" fill="#C084FC"/>
-        <line x1="0" y1="0" x2="0" y2="-20" stroke="#C084FC" stroke-width="1.8"/>
-        <line x1="0" y1="0" x2="18" y2="10" stroke="#C084FC" stroke-width="1.8"/>
-        <line x1="0" y1="0" x2="-18" y2="10" stroke="#C084FC" stroke-width="1.8"/>
+        <animateTransform attributeName="transform" type="translate" values="0 -3;0 3;0 -3" dur="3.6s" repeatCount="indefinite"/>
+        <polygon points="-11,-11 -2,-6 -2,4 -11,-1" fill="#A855F7"/>
+        <polygon points="0,-5 9,0 9,10 0,5" fill="#C084FC"/>
+        <polygon points="0,-16 9,-11 9,-3 0,-8" fill="#7E22CE"/>
+        <polygon points="-11,1 -2,6 -2,16 -11,11" fill="#A855F7" opacity="0.8"/>
       </g>
-      <text y="36" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#C084FC" text-anchor="middle">AGENTIC AI</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#C084FC" text-anchor="middle">TERRAFORM</text>
     </g>
 
-    <!-- JAVA / SPRING BOOT -->
-    <g transform="translate(760, 105)">
+    <!-- Node 2: AWS CLOUD (Top Right) -->
+    <g transform="translate(1085, 120)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#FF9900" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="translate" values="0 4; 0 -4; 0 4" dur="4s" repeatCount="indefinite"/>
-        <path d="M-12,14 C-16,3 -5,-14 14,-18 C14,-18 16,5 -2,16 Z" fill="#6DB33F"/>
-        <path d="M-8,10 C0,1 10,-8 14,-18" stroke="#040910" stroke-width="1.6" fill="none"/>
+        <animateTransform attributeName="transform" type="translate" values="0 3;0 -3;0 3" dur="3.4s" repeatCount="indefinite"/>
+        <text y="-1" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="16" fill="#FF9900" text-anchor="middle">AWS</text>
+        <path d="M -14,7 Q 0,15 16,3" fill="none" stroke="#FF9900" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon points="13,1 19,3 15,8" fill="#FF9900"/>
       </g>
-      <text y="32" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#6DB33F" text-anchor="middle">SPRING BOOT</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#FF9900" text-anchor="middle">AWS CLOUD</text>
     </g>
 
-    <!-- DOCKER -->
-    <g transform="translate(920, 280)">
+    <!-- Node 3: CI/CD & DEVSECOPS (Middle Left) -->
+    <g transform="translate(770, 228)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="translate" values="-10 0; 10 0; -10 0" dur="4.5s" repeatCount="indefinite"/>
-        <path d="M-18,4 Q0,16 18,4 Q12,-6 22,-12 L-22,-12 Q-22,0 -18,4 Z" fill="#2496ED"/>
-        <rect x="-14" y="-20" width="7" height="7" fill="#040910" stroke="#2496ED" stroke-width="1.5"/>
-        <rect x="-5" y="-20" width="7" height="7" fill="#040910" stroke="#2496ED" stroke-width="1.5"/>
-        <rect x="4" y="-20" width="7" height="7" fill="#040910" stroke="#2496ED" stroke-width="1.5"/>
-        <rect x="-10" y="-29" width="7" height="7" fill="#040910" stroke="#2496ED" stroke-width="1.5"/>
-        <rect x="-1" y="-29" width="7" height="7" fill="#040910" stroke="#2496ED" stroke-width="1.5"/>
+        <animateTransform attributeName="transform" type="rotate" values="-5;5;-5" dur="4s" repeatCount="indefinite"/>
+        <path d="M 0,-13 L 12,-7 L 12,2 C 12,9 0,14 0,14 C 0,14 -12,9 -12,2 L -12,-7 Z" fill="none" stroke="#10B981" stroke-width="2"/>
+        <path d="M -5,0 L -1,4 L 6,-4" fill="none" stroke="#5EEAD4" stroke-width="2.2" stroke-linecap="round"/>
       </g>
-      <text y="30" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#2496ED" text-anchor="middle">DOCKER</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle">CI/CD + TRIVY</text>
     </g>
 
-    <!-- AWS -->
-    <g transform="translate(1090, 280)">
+    <!-- Node 4: DOCKER CONTAINERS (Middle Right) -->
+    <g transform="translate(1120, 228)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#2496ED" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="translate" values="0 -6; 0 6; 0 -6" dur="3.8s" repeatCount="indefinite"/>
-        <text y="-3" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-size="20" fill="#FF9900" text-anchor="middle">AWS</text>
-        <path d="M -16,8 Q 0,18 20,4" fill="none" stroke="#FF9900" stroke-width="3" stroke-linecap="round"/>
-        <polygon points="16,1 23,4 18,10" fill="#FF9900"/>
+        <animateTransform attributeName="transform" type="translate" values="-4 0;4 0;-4 0" dur="4.2s" repeatCount="indefinite"/>
+        <path d="M-14,4 Q0,13 14,4 Q10,-4 17,-8 L-17,-8 Q-17,0 -14,4 Z" fill="#2496ED"/>
+        <rect x="-11" y="-14" width="5.5" height="5.5" fill="#040910" stroke="#38BDF8" stroke-width="1.2"/>
+        <rect x="-3.5" y="-14" width="5.5" height="5.5" fill="#040910" stroke="#38BDF8" stroke-width="1.2"/>
+        <rect x="4" y="-14" width="5.5" height="5.5" fill="#040910" stroke="#38BDF8" stroke-width="1.2"/>
+        <rect x="-7" y="-21" width="5.5" height="5.5" fill="#040910" stroke="#38BDF8" stroke-width="1.2"/>
       </g>
-      <text y="32" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#FF9900" text-anchor="middle">CLOUD</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">DOCKER</text>
     </g>
 
-    <!-- POSTGRESQL / MYSQL (Database Node) -->
-    <g transform="translate(1060, 95)">
+    <!-- Node 5: LINUX & BASH (Bottom Left) -->
+    <g transform="translate(805, 338)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="translate" values="0 5; 0 -5; 0 5" dur="3.2s" repeatCount="indefinite"/>
-        <ellipse cx="0" cy="-10" rx="15" ry="5.5" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
-        <path d="M-15,-10 L-15,9 C-15,13.5 15,13.5 15,9 L15,-10" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
-        <path d="M-15,-1 C-15,3.5 15,3.5 15,-1" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+        <rect x="-14" y="-11" width="28" height="22" rx="3.5" fill="#061224" stroke="#F59E0B" stroke-width="1.8"/>
+        <path d="M -8,-3 L -3,1 L -8,5" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+        <line x1="0" y1="5" x2="8" y2="5" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
       </g>
-      <text y="30" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">SQL DB</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle">LINUX OPS</text>
     </g>
 
-    <!-- REST API / JWT AUTH -->
-    <g transform="translate(770, 280)">
+    <!-- Node 6: PROMETHEUS & GRAFANA (Bottom Right) -->
+    <g transform="translate(1085, 338)">
+      <circle cx="0" cy="0" r="30" fill="#050e1e" stroke="#F43F5E" stroke-opacity="0.7" stroke-width="1.6"/>
       <g filter="url(#gh-glow)">
-        <animateTransform attributeName="transform" type="rotate" values="-6; 6; -6" dur="3s" repeatCount="indefinite"/>
-        <rect x="-16" y="-12" width="32" height="24" rx="4" fill="#061528" stroke="#10B981" stroke-width="2"/>
-        <circle cx="-6" cy="0" r="3" fill="#10B981"/>
-        <circle cx="6" cy="0" r="3" fill="#10B981"/>
-        <line x1="-3" y1="0" x2="3" y2="0" stroke="#10B981" stroke-width="1.5"/>
+        <path d="M -14,7 L -7,-2 L -1,4 L 6,-8 L 14,1" fill="none" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="6" cy="-8" r="2.8" fill="#FB7185"/>
+        <circle cx="-1" cy="4" r="2.2" fill="#FB7185"/>
       </g>
-      <text y="30" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle">REST / JWT</text>
+      <text y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#FB7185" text-anchor="middle">OBSERVABILITY</text>
     </g>
 
+    <!-- Bottom HUD Strip -->
+    <text x="50" y="418" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#64748B">AWS • TERRAFORM • DOCKER • KUBERNETES • JENKINS • PROMETHEUS • GRAFANA • JAVA &amp; PYTHON</text>
+    <text x="1150" y="418" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#38BDF8" text-anchor="end">STATUS: READY FOR CLOUDOPS &amp; DEVOPS</text>
   </g>
 </svg>
