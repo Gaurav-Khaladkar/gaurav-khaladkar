@@ -200,20 +200,14 @@ languages: [English, Marathi, Hindi]
 <br/>
 
 <details>
-<summary><b>📦 Additional Full-Stack, AI &amp; Mobile Engineering Repositories (9 Projects)</b></summary>
+<summary><b>📦 Additional Applied AI, Testing &amp; Backend Systems (3 Selected Projects)</b></summary>
 <br/>
 
 | Repository | Stack | Summary | Link |
 | :--- | :--- | :--- | :--- |
 | `AI-Based-Automated-Software-Testing-Platform` | `Spring Boot 3` `React 18` `Python ML` `Selenium` `Docker Compose` | ML defect prediction &amp; self-healing test locator engine | [Repo ↗](https://github.com/Gaurav-Khaladkar/AI-Based-Automated-Software-Testing-Platform) |
-| `ai-interview-copilot` | `Java 17/21` `JavaFX` `Whisper` `Ollama` `SQLite` | Voice mock interview copilot &amp; ATS scorer | [Repo ↗](https://github.com/Gaurav-Khaladkar/ai-interview-copilot) |
-| `ai-chat-workbench` | `Next.js` `React 19` `TypeScript` `Tailwind CSS` | Multi-model LLM streaming workbench | [Repo ↗](https://github.com/Gaurav-Khaladkar/ai-chat-workbench) |
-| `MicroCampus` | `TypeScript` `Node.js` `Express` `MongoDB` `JWT RBAC` | Academic campus LMS engine with role-based access | [Repo ↗](https://github.com/Gaurav-Khaladkar/MicroCampus) |
-| `Bookshop` | `React 18` `Express 5` `MySQL 8` `JWT` | Full-stack BookHub e-commerce application | [Repo ↗](https://github.com/Gaurav-Khaladkar/Bookshop) |
-| `UrbanThali-Foods` | `TypeScript` `Turborepo` `Next.js` `React Native` `Docker` | Modular food dispatch monorepo platform | [Repo ↗](https://github.com/Gaurav-Khaladkar/UrbanThali-Foods) |
-| `Zomatoclone_AI` | `React 18` `Spring Boot 3` `Android Java` `MySQL 8` | Hyperlocal delivery platform with live tracking | [Repo ↗](https://github.com/Gaurav-Khaladkar/Zomatoclone_AI) |
-| `Startup-Idea-Evaluator-AI-Voting-App` | `React Native` `Expo` `TypeScript` | Venture feasibility scoring &amp; voting app | [Repo ↗](https://github.com/Gaurav-Khaladkar/Startup-Idea-Evaluator-AI-Voting-App) |
-| `Chatgpt` | `Node.js` `Express` `React` `OpenAI API` `JWT` | Conversational LLM web client with session persistence | [Repo ↗](https://github.com/Gaurav-Khaladkar/Chatgpt) |
+| `ai-interview-copilot` | `Java 17/21` `JavaFX` `Whisper` `Ollama` `SQLite` | Local-first voice mock interview copilot &amp; ATS scorer | [Repo ↗](https://github.com/Gaurav-Khaladkar/ai-interview-copilot) |
+| `MicroCampus` | `TypeScript` `Node.js` `Express` `MongoDB` `JWT RBAC` | Backend REST API with role-based JWT access control | [Repo ↗](https://github.com/Gaurav-Khaladkar/MicroCampus) |
 
 </details>
 
