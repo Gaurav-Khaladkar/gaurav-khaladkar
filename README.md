@@ -5,7 +5,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://gaurav-portfolio-2026.web.app" target="_blank">
-  <img width="100%" src="./hero.svg?v=6" alt="Gaurav Khaladkar — Cloud Engineer, AWS, Terraform, Docker, Kubernetes &amp; CI/CD" />
+  <img width="100%" src="./hero.svg?v=7" alt="Gaurav Khaladkar — Cloud Engineer, AWS, Terraform, Docker, Kubernetes &amp; CI/CD" />
 </a>
 
 <br/>
@@ -58,11 +58,11 @@
 
 ```yaml
 name: Gaurav Khaladkar
-headline: "Cloud Engineer | Cloud & DevOps | AWS | Docker | Terraform | CI/CD | Prometheus & Grafana | Java & Python"
+headline: "Cloud Engineer | AWS, Linux, Terraform, Docker & Kubernetes | CI/CD (Jenkins), Prometheus & Grafana | Agentic AI & RAG"
 location: Pune, Maharashtra, India
 portfolio_web: https://gaurav-portfolio-2026.web.app
 experience:
-  - company: Matfly Solutions Private Limited (Pune, Maharashtra | Full-time | 2 yrs 4 mos)
+  - company: Matfly Solutions Private Limited (Pune, Maharashtra | Full-time | 2 yrs 5 mos)
     roles:
       - title: Cloud Engineer
         period: Aug 2025 – Present
@@ -116,7 +116,7 @@ languages: [English, Marathi, Hindi]
 <br/>
 
 <details open>
-<summary><b>☁️ Work Experience // Matfly Solutions Private Limited (2 yrs 4 mos · Full-time)</b></summary>
+<summary><b>☁️ Work Experience // Matfly Solutions Private Limited (2 yrs 5 mos · Full-time)</b></summary>
 <br/>
 
 #### 1. **Cloud Engineer** — `Aug 2025 – Present` | *Pune, Maharashtra*
@@ -163,7 +163,7 @@ languages: [English, Marathi, Hindi]
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/Gaurav-Khaladkar?tab=repositories">
-  <img width="100%" src="./mission_control_v3.svg?v=5" alt="Mission Control Flagship Cloud &amp; DevOps Projects" />
+  <img width="100%" src="./mission_control_v3.svg?v=7" alt="Mission Control Curated Cloud, DevOps &amp; Linux Systems" />
 </a>
 
 <br/><br/>
@@ -219,7 +219,7 @@ languages: [English, Marathi, Hindi]
 
 <br/>
 <a href="https://github.com/Gaurav-Khaladkar?tab=achievements" target="_blank">
-  <img width="100%" src="./achievements_showcase.svg?v=5" alt="Engineering Achievements, Career Milestones &amp; GitHub Badges" />
+  <img width="100%" src="./achievements_showcase.svg?v=7" alt="Engineering Achievements, Career Milestones &amp; GitHub Badges" />
 </a>
 
 <br/><br/>
@@ -267,7 +267,7 @@ languages: [English, Marathi, Hindi]
 <!-- ██                CAREER, CERTIFICATION & EDUCATION              ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./education_timeline.svg?v=6" alt="Career, Certification &amp; Academic Trajectory" />
+<img width="100%" src="./education_timeline.svg?v=7" alt="Career, Certification &amp; Academic Trajectory" />
 
 <br/><br/>
 
@@ -309,7 +309,7 @@ languages: [English, Marathi, Hindi]
 <h2 align="center">📊 `> SYSTEM_TELEMETRY.render()`</h2>
 <br/>
 
-<img width="100%" src="./github_telemetry.svg?v=5" alt="GitHub Engineering Telemetry Snapshot" />
+<img width="100%" src="./github_telemetry.svg?v=7" alt="GitHub Engineering Telemetry Snapshot" />
 
 <br/><br/>
 

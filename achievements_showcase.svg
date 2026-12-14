@@ -118,12 +118,12 @@
     <rect width="352" height="134" class="card" stroke="#22D3EE" stroke-opacity="0.55"/>
     <rect x="0" y="16" width="4" height="102" rx="2" fill="#22D3EE"/>
     <text x="20" y="28" class="mono c-tag" fill="#22D3EE">05 // OPEN-SOURCE SYSTEMS</text>
-    <text x="20" y="54" class="sans c-title">22 Public Repos • Cloud &amp; AI</text>
+    <text x="20" y="54" class="sans c-title">24 Public Repos • 11 Curated</text>
     <text x="20" y="78" class="sans c-desc">
-      <tspan x="20" dy="0">Delivered TerraVoyage (Spring Boot 3 + FastAPI)</tspan>
-      <tspan x="20" dy="18">&amp; CloudOps-AI-Agent with HITL safety gates.</tspan>
+      <tspan x="20" dy="0">Delivered CloudOps-AI-Agent (HITL SRE), Linux</tspan>
+      <tspan x="20" dy="18">Automation Toolkit &amp; TerraVoyage stack.</tspan>
     </text>
-    <text x="20" y="120" class="mono c-meta" fill="#A5F3FC">DOCKER COMPOSE • RAG • LINUX</text>
+    <text x="20" y="120" class="mono c-meta" fill="#A5F3FC">TERRAFORM • BASH • RAG • DOCKER</text>
   </g>
 
   <!-- Card 6: M.C.S. & ITIL SLA -->
