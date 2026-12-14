@@ -219,7 +219,7 @@ languages: [English, Marathi, Hindi]
 
 <br/>
 <a href="https://github.com/Gaurav-Khaladkar?tab=achievements" target="_blank">
-  <img width="100%" src="./achievements_showcase.svg?v=7" alt="Engineering Achievements, Career Milestones &amp; GitHub Badges" />
+  <img width="100%" src="./achievements_showcase.svg?v=8" alt="Engineering Achievements, Career Milestones &amp; GitHub Badges" />
 </a>
 
 <br/><br/>
@@ -309,7 +309,7 @@ languages: [English, Marathi, Hindi]
 <h2 align="center">📊 `> SYSTEM_TELEMETRY.render()`</h2>
 <br/>
 
-<img width="100%" src="./github_telemetry.svg?v=7" alt="GitHub Engineering Telemetry Snapshot" />
+<img width="100%" src="./github_telemetry.svg?v=8" alt="GitHub Engineering Telemetry Snapshot" />
 
 <br/><br/>
 
