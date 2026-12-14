@@ -109,7 +109,7 @@
     <text x="932.5" y="41" class="mono" font-size="13.5" font-weight="700" fill="#A7F3D0" text-anchor="middle">Aug 2025 – Present</text>
 
     <text x="32" y="106" class="sans" font-size="14.5" fill="#CBD5E1">
-      • Transitioned from Linux system administration into AWS cloud operations (EC2, IAM, S3, VPC, CloudWatch).
+      • Manage AWS cloud operations (EC2, IAM, S3, VPC, CloudWatch), automation &amp; operational reliability.
     </text>
     <text x="32" y="131" class="sans" font-size="14.5" fill="#CBD5E1">
       • Built infrastructure as code with Terraform, containerised workloads with Docker, and automated delivery via CI/CD pipelines.
@@ -153,16 +153,16 @@
   <g transform="translate(360, 580)">
     <rect width="1060" height="168" rx="14" fill="#061920" fill-opacity="0.95" stroke="#22D3EE" stroke-width="1.6"/>
     <text x="32" y="42" class="sans" font-size="22" font-weight="800" fill="#ECFEFF">SOFTWARE DEVELOPER — GTL Software Pvt. Ltd.</text>
-    <text x="32" y="68" class="mono" font-size="14.5" fill="#67E8F9">Pune, Maharashtra • Full-time • REST APIs &amp; Agile Delivery</text>
+    <text x="32" y="68" class="mono" font-size="14.5" fill="#67E8F9">Pune, Maharashtra • Full-time • Java, Spring, Hibernate &amp; MySQL</text>
 
     <rect x="835" y="20" width="195" height="32" rx="6" fill="#082b33" stroke="#22D3EE" stroke-width="1.3"/>
     <text x="932.5" y="41" class="mono" font-size="13.5" font-weight="700" fill="#A5F3D0" text-anchor="middle">Jan 2024 – Jun 2024</text>
 
     <text x="32" y="106" class="sans" font-size="14.5" fill="#CBD5E1">
-      • Integrated REST APIs into frontend interfaces over HTTP/HTTPS, consuming backend services &amp; handling API errors.
+      • Built a web-based Tourism Management System using Java (Spring, Hibernate), MySQL &amp; responsive Bootstrap UI.
     </text>
     <text x="32" y="131" class="sans" font-size="14.5" fill="#CBD5E1">
-      • Collaborated in cross-functional Agile sprints; troubleshot UI/API root causes and documented data flows &amp; configs.
+      • Implemented destination search, travel package booking workflows, and centralized agency reservation tracking.
     </text>
   </g>
 

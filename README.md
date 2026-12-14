@@ -5,7 +5,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://gaurav-portfolio-2026.web.app" target="_blank">
-  <img width="100%" src="./hero.svg?v=5" alt="Gaurav Khaladkar — Cloud Engineer, AWS, Terraform, Docker, Kubernetes &amp; CI/CD" />
+  <img width="100%" src="./hero.svg?v=6" alt="Gaurav Khaladkar — Cloud Engineer, AWS, Terraform, Docker, Kubernetes &amp; CI/CD" />
 </a>
 
 <br/>
@@ -27,9 +27,6 @@
 </a>&nbsp;
 <a href="mailto:gauravkhaldkar2001@gmail.com">
   <img src="https://img.shields.io/badge/%F0%9F%93%A7_EMAIL-38BDF8?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Email"/>
-</a>&nbsp;
-<a href="tel:+919527298977">
-  <img src="https://img.shields.io/badge/%F0%9F%93%9E_+91_9527298977-22D3EE?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="Phone"/>
 </a>&nbsp;
 <a href="https://github.com/Gaurav-Khaladkar">
   <img src="https://img.shields.io/badge/%F0%9F%92%BB_GITHUB-5EEAD4?style=for-the-badge&amp;logoColor=black&amp;labelColor=040910" alt="GitHub"/>
@@ -77,7 +74,7 @@ experience:
     roles:
       - title: Software Developer
         period: Jan 2024 – Jun 2024
-        focus: REST API Integration over HTTP/HTTPS, Dynamic UI & Error Handling, Agile Sprints, Technical Documentation
+        focus: Java (Spring, Hibernate), MySQL & Bootstrap — Web-Based Tourism Management System
 education:
   - "M.C.S. — Savitribai Phule Pune University (2024)"
   - "B.C.S. — H.V. Desai College, Pune University (2022)"
@@ -123,7 +120,7 @@ languages: [English, Marathi, Hindi]
 <br/>
 
 #### 1. **Cloud Engineer** — `Aug 2025 – Present` | *Pune, Maharashtra*
-- Transitioned from Linux system administration into cloud operations, working with AWS services including **EC2, IAM, S3, VPC and CloudWatch**.
+- Manage AWS cloud infrastructure and operations across **EC2, IAM, S3, VPC and CloudWatch**, building on a strong Linux administration foundation.
 - Worked with **Terraform** for infrastructure as code, **Docker** for containerisation and **CI/CD pipelines** for automated delivery.
 - Used **Prometheus, Grafana and AWS CloudWatch** for monitoring and alerting on cloud and server infrastructure.
 
@@ -142,10 +139,10 @@ languages: [English, Marathi, Hindi]
 <br/>
 
 #### **Software Developer** — `Jan 2024 – Jun 2024` | *Pune, Maharashtra*
-- Integrated **REST APIs** into frontend interfaces over **HTTP/HTTPS**, consuming backend data services, rendering dynamic content and handling API errors.
-- Worked in a cross-functional **Agile team**: joined sprint cycles, discussed requirements and solutions, and coordinated with team members to deliver on schedule.
-- Troubleshot **UI and API integration issues** with the team, identifying root causes and applying fixes.
-- Documented **component functionality, data flows and configuration steps** for team reference.
+- Built a full-stack web-based **Tourism Management System** using **Java (Spring, Hibernate)**, **MySQL**, and **Bootstrap**.
+- Implemented back-end business logic and ORM persistence layers with **Spring and Hibernate** backed by **MySQL**.
+- Developed customer workflows for destination search, travel package browsing, and online bookings.
+- Built centralized agency tools for tour management, reservation tracking, and operations with a responsive **Bootstrap** UI.
 
 </details>
 
@@ -198,7 +195,7 @@ languages: [English, Marathi, Hindi]
 | **[`aws-ec2-webserver-deployment`](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment)** | `AWS EC2` `Ubuntu Linux` `Nginx` `Bash` `CloudWatch` `SSH Hardening` | Automated Nginx deployment on EC2 Ubuntu with restricted security groups, key-based SSH, and CloudWatch CPU alarms. | [Explore Repo ↗](https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment) |
 | **[`docker-flask-cicd-pipeline`](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline)** | `Docker` `GitHub Actions` `Python Flask` `Docker Hub` | Containerized Python Flask service with multi-stage Docker builds and automated GitHub Actions build/push workflow. | [Inspect Pipeline ↗](https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline) |
 | **[`linux-admin-automation-toolkit`](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit)** | `Linux` `Bash` `Cron` `Ubuntu` `CentOS` `POSIX Permissions` | Modular Bash automation suite for user/group provisioning, permission audits, log cleanup, and cron-scheduled backups. | [View Toolkit ↗](https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit) |
-| **[`linux-server-health-monitor`](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor)** | `Bash` `systemd` `Cron` `Log Aggregation` `Alerting` | Production Linux health monitor tracking CPU, RAM, disk thresholds, and service recovery with structured alerting. | [View Monitor ↗](https://github.com/Gaurav-Khaladkar/linux-server-health-monitor) |
+| **[`gaurav-portfolio`](https://github.com/Gaurav-Khaladkar/gaurav-portfolio)** | `React 19` `TypeScript` `Vite` `Tailwind CSS` `Firebase` | Interactive Cloud &amp; DevOps portfolio featuring a live CLI drawer, animated architecture storyboards, and verified resume. | [Explore Portfolio ↗](https://github.com/Gaurav-Khaladkar/gaurav-portfolio) |
 
 <br/>
 
@@ -261,7 +258,7 @@ languages: [English, Marathi, Hindi]
   <br/><br/>
   <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/kubernetes_helm.svg?v=5" alt="Kubernetes &amp; Helm 3"/></a>&nbsp;
   <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/cicd_devsecops.svg?v=5" alt="Jenkins &amp; GitHub Actions CI/CD"/></a>&nbsp;
-  <a href="https://github.com/Gaurav-Khaladkar/linux-server-health-monitor" target="_blank"><img width="32%" src="./certs/prometheus_grafana.svg?v=5" alt="Prometheus, Grafana &amp; CloudWatch"/></a>
+  <a href="https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd" target="_blank"><img width="32%" src="./certs/prometheus_grafana.svg?v=5" alt="Prometheus, Grafana &amp; CloudWatch"/></a>
   <br/><br/>
   <a href="https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit" target="_blank"><img width="32%" src="./certs/linux_administration.svg?v=5" alt="Linux Administration &amp; ITIL"/></a>&nbsp;
   <a href="https://github.com/Gaurav-Khaladkar/docker-flask-cicd-pipeline" target="_blank"><img width="32%" src="./certs/docker_containers.svg?v=5" alt="Docker Containerization"/></a>&nbsp;
@@ -276,7 +273,7 @@ languages: [English, Marathi, Hindi]
 <!-- ██                CAREER, CERTIFICATION & EDUCATION              ██ -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="./education_timeline.svg?v=5" alt="Career, Certification &amp; Academic Trajectory" />
+<img width="100%" src="./education_timeline.svg?v=6" alt="Career, Certification &amp; Academic Trajectory" />
 
 <br/><br/>
 
